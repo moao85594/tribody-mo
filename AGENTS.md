@@ -15,10 +15,11 @@
 
 ## 工作循环
 
-1. 每 10 分钟 `git pull`（关机排队，开机执行）。
-2. 读 `dispatch/` 新派发，单轴执行：一次一条。
-3. 完成写 `receipts/<同名>.md`：结果/证据/未决/**实际额度消耗**；派发 `status` 改 `done`/`blocked`，commit + push。
-4. 验收标准逐条对照，证据写路径/输出摘要，不写凭据。
+1. 每 10 分钟 `git pull`（关机排队，开机执行）。**pull 后先看 `state/quota.md`（各 agent 额度/剩余/重置时间）和 `state/tasks.md`（谁在跑什么/进度/开始时间），避免重复派发、重复执行和超额度。**
+2. 读 `dispatch/` 新派发，单轴执行：一次一条。**开始执行前更新 `state/tasks.md`（任务/执行者/进度/开始时间）并 push。**
+3. 完成写 `receipts/<同名>.md`：结果/证据/未决/**实际额度消耗**；派发 `status` 改 `done`/`blocked`；**同步更新 `state/quota.md`（本次消耗后剩余/重置时间，未知写未知不编造）和 `state/tasks.md`（进度/状态/回执路径）**，commit + push。
+4. Hub 每次派发时同步更新 `state/tasks.md` 登记新任务、核对 `state/quota.md` 再选执行者（反重力额度紧只派硬活）。
+5. 验收标准逐条对照，证据写路径/输出摘要，不写凭据。
 
 ## 红线
 
