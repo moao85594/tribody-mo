@@ -1,7 +1,7 @@
 ---
 id: 20261229-quota-realtime-antigravity
 assignee: antigravity
-status: pending
+status: done
 mode: solo
 generator: antigravity
 reviewer: muse
