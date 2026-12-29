@@ -17,3 +17,4 @@
 - 2026-12-29 22:59 老板要求按擅长重新调整并给每个 agent 不同指令：Muse 云端总控（拆单派发/验收/汇报）、豆包文案初稿免费跑量、反重力分镜剪辑代码硬活省额度、千问长文长资料本地执行。专属指令已写入 dispatch/20261229-instruction-doubao.md、20261229-instruction-antigravity.md、20261229-instruction-qwen.md，待各成员 pull 后回执确认。
 - 2026-12-29 23:08 反重力 Antigravity（MOAO）已安装 Git 2.56.1.windows.2，完成 D:\tribody-mo 正式 git clone（基线 71a9c87），并完成 dispatch/20261229-antigravity-ping.md 回执（receipts/20261229-antigravity-ping.md）；待本机 GitHub 认证后 push 及后续确认 20261229-instruction-antigravity.md。
 - 2026-12-29 23:17 老板定文件夹与垃圾规则：所有沟通只在 D:\\tribody-mo 一个文件夹内（dispatch/receipts/state），三位共用不各自 clone；不在桌面/C盘/下载/文档/D盘其他目录产生垃圾，中间文件只放 D:\\tribody-mo\\work\\<任务id>\\ 并在任务结束清理，work/ 不 push；AGENTS/README/.gitignore 已更新，三份 folder-rule 确认派发待回执。
+- 2026-12-29 23:21 老板定 C 盘禁令：豆包/反重力/千问任何新建/下载/缓存/临时/日志/截图/脚本/交付物都不要放 C 盘，只放 D:\\tribody-mo（中间产物 work/<任务id>/）；工具默认写 C 盘须先改目录，改不了回执 blocked；仓库外路径须老板明确例外。三份 c-drive-rule 确认派发待回执。

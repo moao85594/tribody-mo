@@ -24,3 +24,9 @@
 - 2026-12-29 23:07 doubao：ping + instruction-doubao 完成回执并 push 成功，记 done；10 分钟 pull 计划任务 TribodyGitPull 已固化。
 - 2026-12-29 23:08 antigravity 完成 Git 安装、正式 clone（D:\tribody-mo）及 20261229-antigravity-ping 回执并提交（receipts/20261229-antigravity-ping.md）。
 - 2026-12-29 23:17 老板定文件夹与垃圾规则：沟通只在 D:\\tribody-mo 一个文件夹，不在电脑产生垃圾；AGENTS/README 已写明，新增三份 folder-rule 确认派发 pending。
+
+| 20261229-c-drive-rule-doubao | doubao | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+| 20261229-c-drive-rule-antigravity | antigravity | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+| 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+
+- 2026-12-29 23:21 老板定 C 盘禁令：任何文件不要 C 盘，只放 D:\\tribody-mo；AGENTS/README 已写明，新增三份 c-drive-rule 确认派发 pending。
