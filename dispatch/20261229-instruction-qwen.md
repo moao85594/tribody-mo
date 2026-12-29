@@ -8,7 +8,7 @@ route_reason: 四体调整通知专属指令；千问按擅长定位确认
 quota_estimate: 低（仅确认调整）
 quota_limit: 低
 time_limit: 60m
-status: pending
+status: done
 created_by: muse
 ---
 
