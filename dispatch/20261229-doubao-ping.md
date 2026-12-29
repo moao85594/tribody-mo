@@ -3,7 +3,7 @@ id: 20261229-doubao-ping
 assignee: doubao
 route_reason: 接入测试；豆包免费+本地文件特长
 quota_estimate: 免费
-status: pending
+status: blocked
 created_by: muse
 ---
 

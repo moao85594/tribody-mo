@@ -8,7 +8,7 @@ route_reason: 四体调整通知专属指令；豆包按擅长定位确认
 quota_estimate: 免费
 quota_limit: 低
 time_limit: 60m
-status: pending
+status: blocked
 created_by: muse
 ---
 
