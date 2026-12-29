@@ -30,3 +30,9 @@
 | 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
 
 - 2026-12-29 23:21 老板定 C 盘禁令：任何文件不要 C 盘，只放 D:\\tribody-mo；AGENTS/README 已写明，新增三份 c-drive-rule 确认派发 pending。
+
+| 20261229-local-fourbody-doubao | doubao | 电脑三体系统改四体千问版第1段：定位盘点备份（只写D:\tribody-mo\work） | 待 pull 执行，supersedes local-upgrade 入口 | 2026-12-29 23:23 | pending |
+| 20261229-local-fourbody-antigravity | antigravity | 第2段：代码与页面改四体（产物D:\tribody-mo\system） | 待第1段回执 done 后执行 | 2026-12-29 23:23 | pending |
+| 20261229-local-fourbody-qwen | qwen | 第3段：文档改四体与一致性核查 | 待第2段回执 done 后执行 | 2026-12-29 23:23 | pending |
+
+- 2026-12-29 23:23 老板定：电脑上的三体系统文件改四体千问版，运用四体系统执行。流水线派发三段（豆包定位备份→反重力改代码页面→千问改文档核查），全程 D 盘不 C 盘、只写 D:\tribody-mo，旧 local-upgrade 不再单独执行。
