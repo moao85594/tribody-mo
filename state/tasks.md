@@ -55,3 +55,6 @@
 | 20261229-stop-ai-poll-antigravity | antigravity | 【紧急插队第一】停 AI 轮询改脚本 pull 省额度（额度已掉一半） | 待执行；其他 antigravity pending 暂停等 Hub 放行 | 2026-12-29 23:38 | pending |
 
 - 2026-12-29 23:38 老板紧急：反重力 AI 每10分钟检查耗额度、额度已掉一半。新增紧急派发 stop-ai-poll-antigravity 插队第一：停 Poll Checker/New Dispatch Handler 等 AI cron，改 Windows 计划任务纯脚本 git pull（不唤醒 AI），其他 antigravity pending 暂停等 Hub 确认额度放行。AGENTS 已写「禁 AI 轮询·脚本 pull」。
+| 20261229-export-cookies-doubao | doubao | 【今晚优先】导出抖音/YouTube/X cookie 到 D:\tribody-mo\work\20261229-export-cookies-doubao\private\（douyin_ada/youtube_ada/x_ada.json），凭据不 push、回执只写条数域名大小，等老板发文件给 Muse | 待 pull 执行，优先于 share-quota/analyze/refine 排队 | 2026-12-29 23:44 | pending |
+
+- 2026-12-29 23:44 老板已在电脑登录好，要求剩下让成员执行。新增 export-cookies-doubao 高优先派发：豆包导出三平台 cookie 只存 D 盘 private\、绝不 push 凭据、回执不贴 cookie 值；某平台未登录/要验证码该项 blocked 不整单停摆，YouTube 频道现状回执写明不擅自建频道。
