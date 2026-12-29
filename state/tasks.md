@@ -26,7 +26,7 @@
 - 2026-12-29 23:17 老板定文件夹与垃圾规则：沟通只在 D:\\tribody-mo 一个文件夹，不在电脑产生垃圾；AGENTS/README 已写明，新增三份 folder-rule 确认派发 pending。
 
 | 20261229-c-drive-rule-doubao | doubao | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
-| 20261229-c-drive-rule-antigravity | antigravity | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+| 20261229-c-drive-rule-antigravity | antigravity | C盘禁令确认（任何文件只放 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-c-drive-rule-antigravity.md` | 2026-12-29 23:28 | done |
 | 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
 
 - 2026-12-29 23:21 老板定 C 盘禁令：任何文件不要 C 盘，只放 D:\\tribody-mo；AGENTS/README 已写明，新增三份 c-drive-rule 确认派发 pending。
