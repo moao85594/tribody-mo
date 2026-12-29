@@ -74,3 +74,6 @@
 | 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | 待触发执行，优先于 analyze/refine | 2026-12-29 23:52 | pending |
 
 - 2026-12-29 23:52 老板定：额度让成员自己交叉检查剩多少。新增 quota-crosscheck 轮换三份（豆包核反重力、反重力核千问台账极简省额度、千问核豆包+Muse），每人自报平台显示值+交叉结论（一致/不一致/无法核实），只改 quota.md 自己行，Muse 汇总对账汇报老板更新工作台；AGENTS 已写交叉检查规则。
+| 20261230-quota-allocate-antigravity | antigravity | 省额度=合理分配继续干硬活不空转：确认+队列预算表（可与crosscheck同批） | 待触发执行；pending队列按序解除暂停 | 2026-12-30 00:02 | pending |
+
+- 2026-12-30 00:02 老板纠正：反重力省额度是合理分配，不是不干活。新增 quota-allocate-antigravity：继续识别派发接硬活，禁AI轮询/不并行/预留底线/按重置摊分，队列按序干（crosscheck→本派发→boss-night+analyze合并→local-fourbody/refine等豆包前置）。

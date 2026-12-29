@@ -84,3 +84,6 @@
 - 核实物只看已登录应用的额度/用量显示数字：不读对话内容、不点验证码、不输密码、不改设置；要登录验证就写无法核实，不硬闯。截图只存 `work/<任务id>/` 不 push。
 - 只改 quota.md 自己那行，他人行不替改，交叉结论写回执由 Muse 对账统一改，防冲突。反重力低额度只做极简短回执+台账核查，不打开他人应用烧额度。
 - 首轮派发：dispatch/20261229-quota-crosscheck-doubao|antigravity|qwen.md（反重力先 stop-ai-poll 再接）；此后额度明显变化/老板点名时再交叉一轮，不搞 AI 轮询式高频核查。
+
+## 反重力省额度=合理分配（2026-12-30 00:02 老板纠正）
+老板原话：「他省额度是合理分配，不是不干活」。stop-ai-poll 的「其他 pending 暂停」不是停工：反重力继续识别 GitHub 派发、继续接硬活（代码/分镜/长文结构），只是额度合理分配不空转——禁 AI 轮询只脚本 pull、solo 一次一条不并行子 Agent（未批准）、最低够用档、批量小回执同批做、预留约 20%–30% 底线到重置、按距重置摊分预算、超 quota_limit 转派豆包/千问。队列按序解除暂停（依赖未满足跳过）：quota-crosscheck → quota-allocate 回执 → boss-night+analyze 合并短回执 → local-fourbody 第2段（等豆包）→ refine 第2段（等豆包）。派发见 dispatch/20261230-quota-allocate-antigravity.md。
