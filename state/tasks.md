@@ -14,7 +14,7 @@
 | 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 完成，回执 receipts/20261229-instruction-qwen.md | 2026-12-29 23:15 | done |
 
 | 20261229-folder-rule-doubao | doubao | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
-| 20261229-folder-rule-antigravity | antigravity | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+| 20261229-folder-rule-antigravity | antigravity | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-folder-rule-antigravity.md` | 2026-12-29 23:28 | done |
 | 20261229-folder-rule-qwen | qwen | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
 
 ## 更新记录
