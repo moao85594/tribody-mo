@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: doubao   # 路由:豆包免费先行→反重力硬活→Muse云端常驻。doubao=本地整理/文案标题口播/文档表格PPT/批量杂活/素材初稿(生视频/Pro模型耗额度须在正文标注) | antigravity=代码调试脚本/视频拆分镜调度/长文工程(付费,只接硬活)
+assignee: doubao   # 路由:文案→反重力,执行→豆包,代码/视频硬活→反重力,Muse云端常驻。doubao=执行(本地整理/批量执行/发布操作/填报表单/按文案制作文档表格PPT,生视频/Pro模型耗额度须标注) | antigravity=文案(标题/口播/正文/长文)+代码调试脚本/视频拆分镜调度
 status: pending    # pending | doing | done | blocked
 created_by: muse
 ---

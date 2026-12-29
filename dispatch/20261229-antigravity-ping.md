@@ -5,9 +5,9 @@ status: pending
 created_by: muse
 ---
 
-# 反重力 Antigravity 接入测试（硬活执行体第一条派发）
+# 反重力 Antigravity 接入测试（文案+硬活执行体第一条派发）
 
-执行体是反重力 Antigravity（用户电脑本地软件，内用 Gemini 模型；Gemini 本身不能跑本地活）。接入三体交接：clone 仓库、读规则、写回执 push、设定时 pull。之后代码/视频/脚本硬活派反重力，本地文件/文案/批量活优先派豆包（免费）。
+执行体是反重力 Antigravity（用户电脑本地软件，内用 Gemini 模型；Gemini 本身不能跑本地活）。接入三体交接：clone 仓库、读规则、写回执 push、设定时 pull。之后文案（标题/口播/正文/长文）与代码/视频/脚本硬活派反重力；执行类活（本地文件/批量执行/发布操作）派豆包（免费）。
 
 ## 目标
 验证本地 agent 能 pull 到派发、执行、push 回执，用户全程不转发。
