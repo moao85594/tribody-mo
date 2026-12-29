@@ -36,3 +36,9 @@
 | 20261229-local-fourbody-qwen | qwen | 第3段：文档改四体与一致性核查 | 待第2段回执 done 后执行 | 2026-12-29 23:23 | pending |
 
 - 2026-12-29 23:23 老板定：电脑上的三体系统文件改四体千问版，运用四体系统执行。流水线派发三段（豆包定位备份→反重力改代码页面→千问改文档核查），全程 D 盘不 C 盘、只写 D:\tribody-mo，旧 local-upgrade 不再单独执行。
+
+| 20261229-refine-doubao | doubao | 四体完善第1段：完善指令+需求盘点+页面文案 | 待 pull 执行 | 2026-12-29 23:27 | pending |
+| 20261229-refine-antigravity | antigravity | 四体完善第2段：网页实时监控台手机电脑可开 | 待 pull 执行 | 2026-12-29 23:27 | pending |
+| 20261229-refine-qwen | qwen | 四体完善第3段：文档完善汇总核查 | 待 pull 执行 | 2026-12-29 23:27 | pending |
+
+- 2026-12-29 23:27 老板确认汇总并要求成员完善指令自己做好：三体改四体千问、一个文件夹D盘禁C盘、参考开源AFangTeam/TriBody-Agents、网页手机电脑实时看谁干活。新增 refine 三段流水线 pending，与 local-fourbody 配合不重复。
