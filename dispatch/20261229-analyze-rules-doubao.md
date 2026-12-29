@@ -9,7 +9,7 @@ route_reason: 老板要求每位成员都分析他的规则并参考成员意见
 quota_estimate: 低（免费）
 quota_limit: 低；免费跑，不用Pro/生视频
 time_limit: 30m
-status: pending
+status: done
 created_by: muse
 ---
 

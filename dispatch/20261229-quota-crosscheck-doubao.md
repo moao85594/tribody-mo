@@ -1,7 +1,7 @@
 ---
 id: 20261229-quota-crosscheck-doubao
 assignee: doubao
-status: pending
+status: done
 mode: critic
 generator: doubao
 reviewer: muse

@@ -3,7 +3,7 @@ id: 20261229-local-upgrade
 assignee: doubao
 route_reason: 本地文件执行活，豆包免费+能碰本地文件；不烧反重力额度
 quota_estimate: 免费
-status: pending
+status: done
 created_by: muse
 ---
 

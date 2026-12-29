@@ -9,7 +9,7 @@ route_reason: 豆包免费跑量，适合盘点完善需求、写页面文案与
 quota_estimate: 低（免费）
 quota_limit: 低；触顶停下回执blocked
 time_limit: 60m
-status: pending
+status: done
 created_by: muse
 ---
 

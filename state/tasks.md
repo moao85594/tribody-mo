@@ -8,12 +8,12 @@
 | 20261229-antigravity-ping | antigravity | 反重力接入测试 | 已完成 Git 安装、clone 与回执（receipts/20261229-antigravity-ping.md） | 2026-12-29 | done |
 | 20261229-kimi-ping | kimi | Kimi 接入测试（已作废） | Kimi 退出四体 | 2026-12-29 | cancelled |
 | 20261229-qwen-ping | qwen | 千问接入测试 | 完成，回执 receipts/20261229-qwen-ping.md | 2026-12-29 23:03 | done |
-| 20261229-local-upgrade | doubao | 本地已建三体改四体千问版并与 GitHub 同步 | 待本地执行 | 2026-12-29 | pending |
+| 20261229-local-upgrade | doubao | 本地已建三体改四体千问版并与 GitHub 同步 | 已被 local-fourbody 流水线接管，回执 receipts/20261229-local-upgrade.md | 2026-12-29 | done |
 | 20261229-instruction-doubao | doubao | 豆包专属指令确认四体调整（Kimi→千问，枚举 doubao|antigravity|qwen） | 已完成回执/push，回执 `receipts/20261229-instruction-doubao.md` | 2026-12-29 23:07 | done |
 | 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 已完成确认并写入回执（receipts/20261229-instruction-antigravity.md），待老板 moao 认证 push | 2026-12-29 23:16 | done |
 | 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 完成，回执 receipts/20261229-instruction-qwen.md | 2026-12-29 23:15 | done |
 
-| 20261229-folder-rule-doubao | doubao | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+| 20261229-folder-rule-doubao | doubao | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 回执 receipts/20261229-folder-rule-doubao.md | 2026-12-29 23:17 | done |
 | 20261229-folder-rule-antigravity | antigravity | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-folder-rule-antigravity.md` | 2026-12-29 23:28 | done |
 | 20261229-folder-rule-qwen | qwen | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
@@ -25,55 +25,56 @@
 - 2026-12-29 23:08 antigravity 完成 Git 安装、正式 clone（D:\tribody-mo）及 20261229-antigravity-ping 回执并提交（receipts/20261229-antigravity-ping.md）。
 - 2026-12-29 23:17 老板定文件夹与垃圾规则：沟通只在 D:\\tribody-mo 一个文件夹，不在电脑产生垃圾；AGENTS/README 已写明，新增三份 folder-rule 确认派发 pending。
 
-| 20261229-c-drive-rule-doubao | doubao | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+| 20261229-c-drive-rule-doubao | doubao | C盘禁令确认（任何文件只放 D:\tribody-mo） | 回执 receipts/20261229-c-drive-rule-doubao.md | 2026-12-29 23:21 | done |
 | 20261229-c-drive-rule-antigravity | antigravity | C盘禁令确认（任何文件只放 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-c-drive-rule-antigravity.md` | 2026-12-29 23:28 | done |
 | 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:21 老板定 C 盘禁令：任何文件不要 C 盘，只放 D:\\tribody-mo；AGENTS/README 已写明，新增三份 c-drive-rule 确认派发 pending。
 
-| 20261229-local-fourbody-doubao | doubao | 电脑三体系统改四体千问版第1段：定位盘点备份（只写D:\tribody-mo\work） | 待 pull 执行，supersedes local-upgrade 入口 | 2026-12-29 23:23 | pending |
+| 20261229-local-fourbody-doubao | doubao | 电脑三体系统改四体千问版第1段：定位盘点备份（只写D:\tribody-mo\work） | 回执 receipts/20261229-local-fourbody-doubao.md | 2026-12-29 23:23 | done |
 | 20261229-local-fourbody-antigravity | antigravity | 第2段：代码与页面改四体（产物D:\tribody-mo\system） | 待第1段回执 done 后执行 | 2026-12-29 23:23 | pending |
 | 20261229-local-fourbody-qwen | qwen | 第3段：文档改四体与一致性核查 | 待第2段回执 done 后执行 | 2026-12-29 23:23 | pending |
 
 - 2026-12-29 23:23 老板定：电脑上的三体系统文件改四体千问版，运用四体系统执行。流水线派发三段（豆包定位备份→反重力改代码页面→千问改文档核查），全程 D 盘不 C 盘、只写 D:\tribody-mo，旧 local-upgrade 不再单独执行。
 
-| 20261229-refine-doubao | doubao | 四体完善第1段：完善指令+需求盘点+页面文案 | 待 pull 执行 | 2026-12-29 23:27 | pending |
+| 20261229-refine-doubao | doubao | 四体完善第1段：完善指令+需求盘点+页面文案 | 回执 receipts/20261229-refine-doubao.md | 2026-12-29 23:27 | done |
 | 20261229-refine-antigravity | antigravity | 四体完善第2段：网页实时监控台手机电脑可开 | 待 pull 执行 | 2026-12-29 23:27 | pending |
 | 20261229-refine-qwen | qwen | 四体完善第3段：文档完善汇总核查 | 待 pull 执行 | 2026-12-29 23:27 | pending |
 
 - 2026-12-29 23:27 老板确认汇总并要求成员完善指令自己做好：三体改四体千问、一个文件夹D盘禁C盘、参考开源AFangTeam/TriBody-Agents、网页手机电脑实时看谁干活。新增 refine 三段流水线 pending，与 local-fourbody 配合不重复。
 
-| 20261229-analyze-rules-doubao | doubao | 圆桌分析老板规则回执意见（执行视角） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+| 20261229-analyze-rules-doubao | doubao | 圆桌分析老板规则回执意见（执行视角） | 回执 receipts/20261229-analyze-rules-doubao.md | 2026-12-29 23:29 | done |
 | 20261229-analyze-rules-antigravity | antigravity | 圆桌分析老板规则回执意见（省额度硬活视角，短回执） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
 | 20261229-analyze-rules-qwen | qwen | 圆桌分析老板规则回执意见（规则汇总条款草案） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:29 老板定：以后任务 Muse 派指令或交能听懂话的人分配，也要参考成员意见；这些话让每位成员都分析一下。新增 analyze-rules 圆桌三份 pending（豆包执行/反重力省额度/千问汇总），只出意见不改规则正文，Muse 汇总后老板确认再合并；额度低上限防圆桌烧额度。
-| 20261229-share-quota-doubao | doubao | 合规分享豆包官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:32 | pending |
+| 20261229-share-quota-doubao | doubao | 合规分享豆包官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | blocked：无专属邀请链接/可用社媒账号，未发帖，回执 receipts/20261229-share-quota-doubao.md | 2026-12-29 23:32 | blocked |
 
 | 20261229-share-quota-qwen | qwen | 合规分享千问官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:32 老板定：豆包和千问能赚免费额度，让他们自己去社交平台分享链接赚。新增 share-quota 两份 pending（豆包短帖/千问长文，各分享自己的官方邀请链接）；合规红线：先核实官方活动规则再发、披露利益相关、每天每人≤1篇、小红书/知乎警告期不发、不私信不评论区贴链不自邀，警告立刻停；到账额度更新 state/quota.md。
 | 20261229-quota-realtime-antigravity | antigravity | 额度实时更新确认（反重力） | 已确认并写回执 `receipts/20261229-quota-realtime-antigravity.md`，已同步 `state/quota.md` | 2026-12-29 23:38 | done |
+| 20261229-quota-realtime-doubao | doubao | 额度实时更新规则确认（首次示范 5 字段） | 回执 receipts/20261229-quota-realtime-doubao.md | 2026-12-30 00:17 | done |
 | 20261229-stop-ai-poll-antigravity | antigravity | 【紧急插队第一】停 AI 轮询改脚本 pull 省额度（额度已掉一半） | 已停 AI 轮询 `task-166`，已建纯脚本计划任务 `\TribodyScriptPull-Antigravity`，回执 `receipts/20261229-stop-ai-poll-antigravity.md`；其余 pending 暂停等 Hub 放行 | 2026-12-29 23:58 | done |
 
 - 2026-12-29 23:38 老板紧急：反重力 AI 每10分钟检查耗额度、额度已掉一半。新增紧急派发 stop-ai-poll-antigravity 插队第一：停 Poll Checker/New Dispatch Handler 等 AI cron，改 Windows 计划任务纯脚本 git pull（不唤醒 AI），其他 antigravity pending 暂停等 Hub 确认额度放行。AGENTS 已写「禁 AI 轮询·脚本 pull」。
-| 20261229-export-cookies-doubao | doubao | 【今晚优先】导出抖音/YouTube/X cookie 到 D:\tribody-mo\work\20261229-export-cookies-doubao\private\（douyin_ada/youtube_ada/x_ada.json），凭据不 push、回执只写条数域名大小，等老板发文件给 Muse | 待 pull 执行，优先于 share-quota/analyze/refine 排队 | 2026-12-29 23:44 | pending |
+| 20261229-export-cookies-doubao | doubao | 【今晚优先】导出抖音/YouTube/X cookie 到 D:\tribody-mo\work\20261229-export-cookies-doubao\private\（douyin_ada/youtube_ada/x_ada.json），凭据不 push、回执只写条数域名大小，等老板发文件给 Muse | 抖音已导出；YouTube/X blocked，回执 receipts/20261229-export-cookies-doubao.md | 2026-12-29 23:44 | blocked |
 
 - 2026-12-29 23:44 老板已在电脑登录好，要求剩下让成员执行。新增 export-cookies-doubao 高优先派发：豆包导出三平台 cookie 只存 D 盘 private\、绝不 push 凭据、回执不贴 cookie 值；某平台未登录/要验证码该项 blocked 不整单停摆，YouTube 频道现状回执写明不擅自建频道。
 
-| 20261229-boss-night-order-doubao | doubao | 老板睡前总指令确认：额度不完/合理分配/免费必拿/Muse指挥汇报 | 待 pull 回执；今晚先 export-cookies 再队列 | 2026-12-29 23:47 | pending |
+| 20261229-boss-night-order-doubao | doubao | 老板睡前总指令确认：额度不完/合理分配/免费必拿/Muse指挥汇报 | 回执 receipts/20261229-boss-night-order-doubao.md | 2026-12-29 23:47 | done |
 | 20261229-boss-night-order-antigravity | antigravity | 老板睡前总指令确认（低额度只接放行硬活） | 待 pull 回执；先 stop-ai-poll 做完停 | 2026-12-29 23:47 | pending |
 | 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:47 老板睡前定：Muse 指挥干活，额度一定不要用完，按更新的额度/重置时间合理分配，不够能免费获得一定要免费获得，完整意思表达给每位成员。新增 boss-night-order 三份专属派发 pending，AGENTS/README 已写总指令；脚本 pull 不唤醒 AI，老板睡觉期间排队靠手动触发，不空转烧额度。
 
-| 20261229-close-chatgpt-app-doubao | doubao | 【今晚优先小活】关掉 ChatGPT 桌面软件+关开机自启，只保留网页版（不卸载不删数据，网页版确认可打开不动登录态） | 待 pull 执行，优先于 share-quota/analyze/refine 排队 | 2026-12-29 23:50 | pending |
+| 20261229-close-chatgpt-app-doubao | doubao | 【今晚优先小活】关掉 ChatGPT 桌面软件+关开机自启，只保留网页版（不卸载不删数据，网页版确认可打开不动登录态） | 回执 receipts/20261229-close-chatgpt-app-doubao.md | 2026-12-29 23:50 | done |
 
 - 2026-12-29 23:50 老板定：把 ChatGPT 软件关掉、只保留网页版，交给成员执行。新增 close-chatgpt-app-doubao 高优先小活：豆包正常关闭桌面软件并关开机自启/后台常驻，验证进程已无，确认网页版 chatgpt.com 可打开且不动登录态；不卸载不删文件不强杀，是否彻底卸载回执未决等老板确认。
 
-| 20261229-quota-crosscheck-doubao | doubao | 【高优先】额度交叉检查：自报免费额度+核反重力台账/实物剩余（约剩一半是否属实） | 待触发执行，优先于 analyze/refine/share | 2026-12-29 23:52 | pending |
+| 20261229-quota-crosscheck-doubao | doubao | 【高优先】额度交叉检查：自报免费额度+核反重力台账/实物剩余（约剩一半是否属实） | 回执 receipts/20261229-quota-crosscheck-doubao.md | 2026-12-29 23:52 | done |
 | 20261229-quota-crosscheck-antigravity | antigravity | 【高优先·极简】额度交叉检查：自报平台剩余/重置+核千问台账（先 stop-ai-poll，做完停） | 已完成，`agy` 实测剩余 **28%**（重置 2027-01-05 00:12，⚠️低额度），千问台账交叉结论 `一致`，回执 `receipts/20261229-quota-crosscheck-antigravity.md` | 2026-12-30 00:06 | done |
-| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | doing，千问执行中（老板触发，短回执省额度） | 2026-12-30 00:03 | doing |
+| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | 完成：自报未知+卡点、豆包台账一致/实物无法核实、Muse台账过期；省额度旗标机制落地；回执 `receipts/20261229-quota-crosscheck-qwen.md` | 2026-12-30 00:03 | done |
 | 20261229-quota-realtime-qwen | qwen | 额度实时更新规则确认（首次示范 5 字段） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:52 老板定：额度让成员自己交叉检查剩多少。新增 quota-crosscheck 轮换三份（豆包核反重力、反重力核千问台账极简省额度、千问核豆包+Muse），每人自报平台显示值+交叉结论（一致/不一致/无法核实），只改 quota.md 自己行，Muse 汇总对账汇报老板更新工作台；AGENTS 已写交叉检查规则。
@@ -84,3 +85,5 @@
 | 20261230-wake-qwen-bailian-doubao | doubao | 【高优先】唤醒千问接入百炼免费额度：核实千问客户端有无自定义API入口，老板本人粘Key，极小测试扣免费额度后触发千问先做crosscheck回执；无入口回执替代方案不硬填不充值 | 待触发执行，插队优先于share/analyze/refine | 2026-12-30 00:26 | pending |
 
 - 2026-12-30 00:26 老板报千问没额度、刚领百炼免费额度，定让豆包唤醒千问一会。新增 wake-qwen-bailian-doubao 高优先：豆包免费唤醒核实入口（百炼API免费额度与千问积分不互通，无入口不硬填），Key只老板本人创建粘贴豆包不碰，测试只扣免费额度不充值，恢复后千问先做一条crosscheck回执。
+- 2026-12-30 00:10 qwen（主会话）：quota-crosscheck-qwen done（消耗低）；省额度机制落地：TribodyQwenPull 纯脚本每10分钟 pull+写旗标 work/qwen-pending.flag，AI 定时任务见旗标才执行、无旗标立即结束。注意：00:05 另一千问会话已把 7 条队列置 doing（commit 3797f93），主会话不重复执行 doing 中的派发，防双会话烧积分；后续以回执落地为准对账。
+- 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。

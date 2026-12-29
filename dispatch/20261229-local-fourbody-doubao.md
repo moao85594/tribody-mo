@@ -9,7 +9,7 @@ route_reason: 本地文件定位/盘点/批量复制是豆包免费强项，先�
 quota_estimate: 免费
 quota_limit: 免费；不用生视频/Pro模型
 time_limit: 60m
-status: pending
+status: done
 created_by: muse
 ---
 

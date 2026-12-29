@@ -9,7 +9,7 @@ route_reason: "老板 2026-12-29 23:44 已在电脑登录好，剩下的让成�
 quota_estimate: "免费（不用 Pro/生视频）"
 quota_limit: "豆包免费；不得用 Pro/生视频模型"
 time_limit: "30m；超时回执已完成部分+卡点"
-status: pending
+status: blocked
 priority: high
 created_by: muse
 ---

@@ -9,7 +9,7 @@ route_reason: "老板2026-12-29 23:32定：豆包/千问能赚免费额度，自
 quota_estimate: "免费-低：核实规则+备稿+发1篇，不用Pro/生视频"
 quota_limit: "免费额度内；不用Pro模型、不生视频；超限停下回执blocked"
 time_limit: "排队在现有pending后一次一条；单次执行≤40m"
-status: pending
+status: blocked
 created_by: muse
 ---
 

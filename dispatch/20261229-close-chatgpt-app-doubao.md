@@ -10,7 +10,7 @@ quota_estimate: "免费（豆包免费，不用 Pro/生视频）"
 quota_limit: "豆包免费；不用 Pro/生视频"
 time_limit: "15m"
 priority: high
-status: pending
+status: done
 created_by: muse
 ---
 
