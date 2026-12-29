@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: doubao   # doubao | antigravity
+assignee: doubao   # doubao | antigravity | kimi
 status: done       # done | blocked
 ---
 
