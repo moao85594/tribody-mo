@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: doubao   # doubao 主力执行(免费,本地文件/文案/批量) | antigravity 反重力硬活(付费,内用Gemini模型,代码/视频/脚本);能给豆包先给豆包
+assignee: doubao   # 路由:豆包免费先行→反重力硬活→Muse云端常驻。doubao=本地整理/文案标题口播/文档表格PPT/批量杂活/素材初稿(生视频/Pro模型耗额度须在正文标注) | antigravity=代码调试脚本/视频拆分镜调度/长文工程(付费,只接硬活)
 status: pending    # pending | doing | done | blocked
 created_by: muse
 ---
