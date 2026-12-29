@@ -1,24 +1,36 @@
 # 三体-Mo 版（云端交接）
 
-- **Hub = Muse（云端）**：拆任务、写派发、验收回执、运营 RelaySIM/自媒体
-- **Executor = Gemini / Antigravity（用户电脑本地）**：写代码、改文件、跑脚本
-- **Advisor = 豆包（用户电脑本地）**：中文标题、口播稿、文案润色
+用户手机跟 Muse 对话下令，三方通过本仓库交接，用户不转发消息。
 
-用户不转发消息。三方只通过本仓库交接。
+## 分工（2026-12-29 确认）
+
+- **Hub 中枢 = Muse（云端，24 小时）**：手机对话入口、拆任务、写派发、验收回执、汇报用户；运营自媒体 / RelaySIM。
+- **主力执行体 = 豆包（用户电脑本地版，免费额度）**：能碰本地文件。负责本地文件操作、中文文案/标题/口播稿、批量杂活、整理资料。**免费额度优先跑量。**
+- **硬活执行体 = Gemini（用户电脑反重力 Antigravity，付费额度已充值）**：负责代码、跨文件编辑调试、视频制作、本地脚本。**只接豆包干不了的硬活，省付费额度。**
+
+## 路由原则
+
+1. 能给豆包的先给豆包（本地文件、文案、批量、整理）。
+2. 代码 / 视频 / 复杂脚本才派 Gemini。
+3. 派发文件必须标注执行体 `assignee: doubao | gemini`、验收标准、禁区。
+4. 电脑关机时本地派发排队，开机 pull 后执行；豆包 / Gemini 每 10 分钟 `git pull` 一次看新派发。
 
 ## 交接协议
-1. Hub 把任务写到 `dispatch/YYYYMMDD-HHMM-<slug>.md` 并 push
-2. 本地 agent 定时/手动 `git pull`，读 `dispatch/` 里 `status: pending` 且 `assignee` 是自己的任务
-3. 执行后把回执写到 `receipts/<同名>.md`（结果 / 证据 / 未决），把派发文件 `status` 改为 `done` 或 `blocked`，commit + push
-4. Hub pull 回执验收；不合格在原派发文件追加 `## 返工` 并把 status 改回 `pending`
+
+1. Hub 把任务写到 `dispatch/YYYYMMDD-HHMM-<slug>.md` 并 push。
+2. 本地 agent 每 10 分钟 `git pull`，读 `dispatch/` 里 `status: pending` 且 `assignee` 是自己的任务。
+3. 执行后把回执写到 `receipts/<同名>.md`（结果 / 证据 / 未决），把派发文件 `status` 改为 `done` 或 `blocked`，commit + push。
+4. Hub pull 回执验收；不合格在原派发文件追加 `## 返工` 并把 status 改回 `pending`。
 
 ## 红线
-- 不碰付款、不点最终付款
-- 不外泄账号密码、Cookie、验证码；回执里不写任何凭据
-- 遇短信验证 / 登录拦截 / 验证码：停下，回执写 `blocked` + 卡在哪，不硬闯
-- 不删用户文件；破坏性操作先在回执里报备等 Hub 确认
+
+- 不发布未授权内容；不碰付款、不点最终付款。
+- 不点短信验证码；遇短信验证 / 登录拦截 / 验证码：停下，回执写 `blocked` + 卡在哪，不硬闯。
+- Cookie、账号密码、验证码等凭据**绝不 push 到本仓库**，回执里不写任何凭据。凭据文件只能单独发给 Hub。
+- 不删用户文件；破坏性操作先在回执里报备等 Hub 确认。
 
 ## 文件
+
 - `dispatch/_template.md` 派发模板
 - `receipts/_template.md` 回执模板
 - `state/status.md` 三方当前状态（Hub 维护）

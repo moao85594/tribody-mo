@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: gemini   # gemini | doubao
+assignee: doubao   # doubao 主力执行(免费,本地文件/文案/批量) | gemini 硬活(付费,代码/视频/脚本);能给豆包先给豆包
 status: pending    # pending | doing | done | blocked
 created_by: muse
 ---
@@ -18,4 +18,6 @@ created_by: muse
 - [ ] 可核查的结果 2
 
 ## 禁区
-- 本任务不许做的事
+- 不发布未授权内容；不付款；不点短信验证码
+- Cookie/账号密码/验证码等凭据不 push 本仓库、不写回执
+- 本任务其他不许做的事
