@@ -52,3 +52,6 @@
 | 20261229-share-quota-qwen | qwen | 合规分享千问官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:32 | pending |
 
 - 2026-12-29 23:32 老板定：豆包和千问能赚免费额度，让他们自己去社交平台分享链接赚。新增 share-quota 两份 pending（豆包短帖/千问长文，各分享自己的官方邀请链接）；合规红线：先核实官方活动规则再发、披露利益相关、每天每人≤1篇、小红书/知乎警告期不发、不私信不评论区贴链不自邀，警告立刻停；到账额度更新 state/quota.md。
+| 20261229-stop-ai-poll-antigravity | antigravity | 【紧急插队第一】停 AI 轮询改脚本 pull 省额度（额度已掉一半） | 待执行；其他 antigravity pending 暂停等 Hub 放行 | 2026-12-29 23:38 | pending |
+
+- 2026-12-29 23:38 老板紧急：反重力 AI 每10分钟检查耗额度、额度已掉一半。新增紧急派发 stop-ai-poll-antigravity 插队第一：停 Poll Checker/New Dispatch Handler 等 AI cron，改 Windows 计划任务纯脚本 git pull（不唤醒 AI），其他 antigravity pending 暂停等 Hub 确认额度放行。AGENTS 已写「禁 AI 轮询·脚本 pull」。

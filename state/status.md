@@ -21,3 +21,4 @@
 - 2026-12-29 23:23 老板定：电脑本地三体系统（127.0.0.1:8765 TriBody 监控台）改四体千问版。已派流水线三段：dispatch/20261229-local-fourbody-doubao.md（定位盘点备份）、-antigravity.md（代码页面，产物 D:\tribody-mo\system）、-qwen.md（文档核查）；D 盘不 C 盘、一个文件夹，原目录只读不删，旧 local-upgrade 入口作废防重复。
 - 2026-12-29 23:29 老板定派单与意见规则：每条指令运用四体、10分钟汇总做前确认、额度合理分配能省就省并学网上省额度、Muse 派指令或交能听懂话的人分配、参考成员意见。已派 analyze-rules 圆桌三份（豆包/反重力/千问各分析回执），Muse 汇总、老板确认后再改规则正文。
 - 2026-12-29 23:31 老板定额度实时更新：每次做完任务 done/blocked 同批更新回执额度字段+state/quota.md 自己那行，不攒批、未知不编造、低额度标注。AGENTS/README/quota/回执模板已写明，三份 quota-realtime 确认派发 pending。
+- 2026-12-29 23:38 老板紧急：反重力额度已掉一半，AI 10分钟轮询检查是耗额度根源（git pull 本身不耗）。已紧急派 dispatch/20261229-stop-ai-poll-antigravity.md 插队第一：停全部 AI cron、改计划任务纯脚本 pull、暂停其他 antigravity pending 等放行；AGENTS 新增禁 AI 轮询规则。注意：本派发仍需反重力下一次 AI 轮询或老板手动触发才能被看到执行。
