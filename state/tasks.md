@@ -87,3 +87,8 @@
 - 2026-12-30 00:26 老板报千问没额度、刚领百炼免费额度，定让豆包唤醒千问一会。新增 wake-qwen-bailian-doubao 高优先：豆包免费唤醒核实入口（百炼API免费额度与千问积分不互通，无入口不硬填），Key只老板本人创建粘贴豆包不碰，测试只扣免费额度不充值，恢复后千问先做一条crosscheck回执。
 - 2026-12-30 00:10 qwen（主会话）：quota-crosscheck-qwen done（消耗低）；省额度机制落地：TribodyQwenPull 纯脚本每10分钟 pull+写旗标 work/qwen-pending.flag，AI 定时任务见旗标才执行、无旗标立即结束。注意：00:05 另一千问会话已把 7 条队列置 doing（commit 3797f93），主会话不重复执行 doing 中的派发，防双会话烧积分；后续以回执落地为准对账。
 - 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。
+| 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | 待触发执行 | 2026-12-30 00:40 | pending |
+| 20261230-review-all-tasks-antigravity | antigravity | 全量复查硬活段极简核（pending四条前置/预算/触发，≤800字可同批） | 待触发，省额度 | 2026-12-30 00:40 | pending |
+| 20261230-review-all-tasks-qwen | qwen | 全量复查文档段核（队列对账/文档过期/额度实报，百炼恢复后） | 待额度恢复 | 2026-12-30 00:40 | pending |
+
+- 2026-12-30 00:40 老板定：把 Muse 那些任务交给四体系统再复查一遍。新增 review-all-tasks 三段：豆包免费做全量主表（仓库+Muse云端+额度，含豆包额度实查与自动执行结论）、反重力极简核硬活段、千问百炼恢复后核文档段；不重复执行 done，账实不符列证据，Muse 汇总汇报老板。
