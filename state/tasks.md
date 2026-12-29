@@ -58,3 +58,9 @@
 | 20261229-export-cookies-doubao | doubao | 【今晚优先】导出抖音/YouTube/X cookie 到 D:\tribody-mo\work\20261229-export-cookies-doubao\private\（douyin_ada/youtube_ada/x_ada.json），凭据不 push、回执只写条数域名大小，等老板发文件给 Muse | 待 pull 执行，优先于 share-quota/analyze/refine 排队 | 2026-12-29 23:44 | pending |
 
 - 2026-12-29 23:44 老板已在电脑登录好，要求剩下让成员执行。新增 export-cookies-doubao 高优先派发：豆包导出三平台 cookie 只存 D 盘 private\、绝不 push 凭据、回执不贴 cookie 值；某平台未登录/要验证码该项 blocked 不整单停摆，YouTube 频道现状回执写明不擅自建频道。
+
+| 20261229-boss-night-order-doubao | doubao | 老板睡前总指令确认：额度不完/合理分配/免费必拿/Muse指挥汇报 | 待 pull 回执；今晚先 export-cookies 再队列 | 2026-12-29 23:47 | pending |
+| 20261229-boss-night-order-antigravity | antigravity | 老板睡前总指令确认（低额度只接放行硬活） | 待 pull 回执；先 stop-ai-poll 做完停 | 2026-12-29 23:47 | pending |
+| 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | 待 pull 回执；share-quota 免费必拿 | 2026-12-29 23:47 | pending |
+
+- 2026-12-29 23:47 老板睡前定：Muse 指挥干活，额度一定不要用完，按更新的额度/重置时间合理分配，不够能免费获得一定要免费获得，完整意思表达给每位成员。新增 boss-night-order 三份专属派发 pending，AGENTS/README 已写总指令；脚本 pull 不唤醒 AI，老板睡觉期间排队靠手动触发，不空转烧额度。

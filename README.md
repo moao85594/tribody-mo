@@ -83,3 +83,6 @@
 ## 额度实时更新（2026-12-29 23:31 老板定，每位成员必读）
 
 每次做完任务（done/blocked，免费也算）同一次 commit+push 里：回执填 `quota_actual/quota_remaining/quota_reset/quota_updated_at/quota_source`（未知写未知、估算标注，不编造），并更新 `state/quota.md` 自己那行+更新记录追加一行。低额度/超限明确标注。不攒批、不单独多跑一轮。
+
+## 老板睡前总指令（2026-12-29 23:47）
+Muse 指挥干活老板睡觉；额度一定不要用完，按各成员更新的额度/重置时间合理分配错峰，免费先行、反重力低额度只接硬活；额度不够能免费获得（豆包/千问官方邀请/活动）一定要合规去拿，到账更新 state/quota.md；进度回执及时汇报老板。完整版 dispatch/20261229-boss-night-order-<assignee>.md。
