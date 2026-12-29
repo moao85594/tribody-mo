@@ -10,7 +10,7 @@ quota_estimate: "极低（短回执≤800字，不跑代码不并行子Agent）"
 quota_limit: "极低；超限停下blocked转豆包"
 time_limit: "15m"
 priority: normal
-status: pending
+status: done
 created_by: muse
 ---
 

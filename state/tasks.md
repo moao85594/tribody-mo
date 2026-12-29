@@ -44,7 +44,7 @@
 - 2026-12-29 23:27 老板确认汇总并要求成员完善指令自己做好：三体改四体千问、一个文件夹D盘禁C盘、参考开源AFangTeam/TriBody-Agents、网页手机电脑实时看谁干活。新增 refine 三段流水线 pending，与 local-fourbody 配合不重复。
 
 | 20261229-analyze-rules-doubao | doubao | 圆桌分析老板规则回执意见（执行视角） | 回执 receipts/20261229-analyze-rules-doubao.md | 2026-12-29 23:29 | done |
-| 20261229-analyze-rules-antigravity | antigravity | 圆桌分析老板规则回执意见（省额度硬活视角，短回执） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+| 20261229-analyze-rules-antigravity | antigravity | 圆桌分析老板规则回执意见（省额度硬活视角，短回执） | 已完成短意见（同批合并），回执 `receipts/20261229-analyze-rules-antigravity.md` | 2026-12-30 00:46 | done |
 | 20261229-analyze-rules-qwen | qwen | 圆桌分析老板规则回执意见（规则汇总条款草案） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:29 老板定：以后任务 Muse 派指令或交能听懂话的人分配，也要参考成员意见；这些话让每位成员都分析一下。新增 analyze-rules 圆桌三份 pending（豆包执行/反重力省额度/千问汇总），只出意见不改规则正文，Muse 汇总后老板确认再合并；额度低上限防圆桌烧额度。
@@ -63,7 +63,7 @@
 - 2026-12-29 23:44 老板已在电脑登录好，要求剩下让成员执行。新增 export-cookies-doubao 高优先派发：豆包导出三平台 cookie 只存 D 盘 private\、绝不 push 凭据、回执不贴 cookie 值；某平台未登录/要验证码该项 blocked 不整单停摆，YouTube 频道现状回执写明不擅自建频道。
 
 | 20261229-boss-night-order-doubao | doubao | 老板睡前总指令确认：额度不完/合理分配/免费必拿/Muse指挥汇报 | 回执 receipts/20261229-boss-night-order-doubao.md | 2026-12-29 23:47 | done |
-| 20261229-boss-night-order-antigravity | antigravity | 老板睡前总指令确认（低额度只接放行硬活） | 待 pull 回执；先 stop-ai-poll 做完停 | 2026-12-29 23:47 | pending |
+| 20261229-boss-night-order-antigravity | antigravity | 老板睡前总指令确认（低额度只接放行硬活） | 已完成确认（实测 17% 触底线停接重活），回执 `receipts/20261229-boss-night-order-antigravity.md` | 2026-12-30 00:46 | done |
 | 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:47 老板睡前定：Muse 指挥干活，额度一定不要用完，按更新的额度/重置时间合理分配，不够能免费获得一定要免费获得，完整意思表达给每位成员。新增 boss-night-order 三份专属派发 pending，AGENTS/README 已写总指令；脚本 pull 不唤醒 AI，老板睡觉期间排队靠手动触发，不空转烧额度。
@@ -88,10 +88,11 @@
 - 2026-12-30 00:10 qwen（主会话）：quota-crosscheck-qwen done（消耗低）；省额度机制落地：TribodyQwenPull 纯脚本每10分钟 pull+写旗标 work/qwen-pending.flag，AI 定时任务见旗标才执行、无旗标立即结束。注意：00:05 另一千问会话已把 7 条队列置 doing（commit 3797f93），主会话不重复执行 doing 中的派发，防双会话烧积分；后续以回执落地为准对账。
 - 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。
 | 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | 待触发执行 | 2026-12-30 00:40 | pending |
-| 20261230-review-all-tasks-antigravity | antigravity | 全量复查硬活段极简核（pending四条前置/预算/触发，≤800字可同批） | 待触发，省额度 | 2026-12-30 00:40 | pending |
+| 20261230-review-all-tasks-antigravity | antigravity | 全量复查硬活段极简核（pending四条前置/预算/触发，≤800字可同批） | 已完成极简核（同批合并），回执 `receipts/20261230-review-all-tasks-antigravity.md` | 2026-12-30 00:46 | done |
 | 20261230-review-all-tasks-qwen | qwen | 全量复查文档段核（队列对账/文档过期/额度实报，百炼恢复后） | 待额度恢复 | 2026-12-30 00:40 | pending |
 
 - 2026-12-30 00:40 老板定：把 Muse 那些任务交给四体系统再复查一遍。新增 review-all-tasks 三段：豆包免费做全量主表（仓库+Muse云端+额度，含豆包额度实查与自动执行结论）、反重力极简核硬活段、千问百炼恢复后核文档段；不重复执行 done，账实不符列证据，Muse 汇总汇报老板。
 | 20261230-auto-work-antigravity | antigravity | 自动干活不超额度：脚本旗标+AI≥60分钟见旗标才醒，20%硬底线、每日≤约1.3%预算（28%摊到2027-01-05重置），触底线停接转派 | 待触发配置（可与review-all同批） | 2026-12-30 00:44 | pending |
 
 - 2026-12-30 00:44 老板定：反重力干活也要自动，但不能超过自己的额度。新增 auto-work-antigravity：脚本pull写旗标零消耗、AI定时≥60分钟无旗标立刻结束、开工前agy usage实测、20%硬底线停接转派、每日预算约1.3%不透支；队列按序自动执行硬活，solo一次一条。
+- 2026-12-30 00:46 antigravity：同批完成 `boss-night-order-antigravity`、`analyze-rules-antigravity`、`review-all-tasks-antigravity`（极简合并省额度）；`agy usage --json` 实测剩余 **17%**（已低于 20% 硬底线，重置 2027-01-05 00:12），`local-fourbody-antigravity`/`refine-antigravity`/`auto-work-antigravity` 保持 `pending` 暂停等重置或 Hub 拍板。
