@@ -10,7 +10,7 @@
 | 20261229-qwen-ping | qwen | 千问接入测试 | 完成，回执 receipts/20261229-qwen-ping.md | 2026-12-29 23:03 | done |
 | 20261229-local-upgrade | doubao | 本地已建三体改四体千问版并与 GitHub 同步 | 待本地执行 | 2026-12-29 | pending |
 | 20261229-instruction-doubao | doubao | 豆包专属指令确认四体调整（Kimi→千问，枚举 doubao|antigravity|qwen） | 回执已写本地，push 卡无凭据，回执 `receipts/20261229-instruction-doubao.md` | 2026-12-29 23:07 | blocked |
-| 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
+| 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 已完成确认并写入回执（receipts/20261229-instruction-antigravity.md），待老板 moao 认证 push | 2026-12-29 23:16 | done |
 | 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 完成，回执 receipts/20261229-instruction-qwen.md | 2026-12-29 23:15 | done |
 
 ## 更新记录
