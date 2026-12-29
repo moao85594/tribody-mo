@@ -1,7 +1,7 @@
 ---
 id: 20261229-quota-realtime-qwen
 assignee: qwen
-status: pending
+status: done
 mode: solo
 generator: qwen
 reviewer: muse

@@ -1,7 +1,7 @@
 ---
 id: 20261229-quota-crosscheck-qwen
 assignee: qwen
-status: pending
+status: done
 mode: critic
 generator: qwen
 reviewer: muse

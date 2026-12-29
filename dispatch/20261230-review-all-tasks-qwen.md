@@ -10,7 +10,7 @@ quota_estimate: "低（只用百炼免费额度或重置后额度）"
 quota_limit: "只许免费额度；无免费额度blocked等老板，不充值"
 time_limit: "20m"
 priority: normal
-status: pending
+status: blocked
 created_by: muse
 ---
 

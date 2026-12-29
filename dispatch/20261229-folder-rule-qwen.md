@@ -1,7 +1,7 @@
 ---
 id: 20261229-folder-rule-qwen
 assignee: qwen
-status: pending
+status: done
 mode: solo
 generator: Muse
 reviewer: Muse
