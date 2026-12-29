@@ -15,7 +15,7 @@
 
 | 20261229-folder-rule-doubao | doubao | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
 | 20261229-folder-rule-antigravity | antigravity | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-folder-rule-antigravity.md` | 2026-12-29 23:28 | done |
-| 20261229-folder-rule-qwen | qwen | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+| 20261229-folder-rule-qwen | qwen | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 ## 更新记录
 - 2026-12-29 Muse 建表，登记 4 条 pending 派发。
@@ -27,7 +27,7 @@
 
 | 20261229-c-drive-rule-doubao | doubao | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
 | 20261229-c-drive-rule-antigravity | antigravity | C盘禁令确认（任何文件只放 D:\tribody-mo） | 已确认并写回执 `receipts/20261229-c-drive-rule-antigravity.md` | 2026-12-29 23:28 | done |
-| 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:21 | pending |
+| 20261229-c-drive-rule-qwen | qwen | C盘禁令确认（任何文件只放 D:\tribody-mo） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:21 老板定 C 盘禁令：任何文件不要 C 盘，只放 D:\\tribody-mo；AGENTS/README 已写明，新增三份 c-drive-rule 确认派发 pending。
 
@@ -45,11 +45,12 @@
 
 | 20261229-analyze-rules-doubao | doubao | 圆桌分析老板规则回执意见（执行视角） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
 | 20261229-analyze-rules-antigravity | antigravity | 圆桌分析老板规则回执意见（省额度硬活视角，短回执） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
-| 20261229-analyze-rules-qwen | qwen | 圆桌分析老板规则回执意见（规则汇总条款草案） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+| 20261229-analyze-rules-qwen | qwen | 圆桌分析老板规则回执意见（规则汇总条款草案） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:29 老板定：以后任务 Muse 派指令或交能听懂话的人分配，也要参考成员意见；这些话让每位成员都分析一下。新增 analyze-rules 圆桌三份 pending（豆包执行/反重力省额度/千问汇总），只出意见不改规则正文，Muse 汇总后老板确认再合并；额度低上限防圆桌烧额度。
 | 20261229-share-quota-doubao | doubao | 合规分享豆包官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:32 | pending |
-| 20261229-share-quota-qwen | qwen | 合规分享千问官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:32 | pending |
+
+| 20261229-share-quota-qwen | qwen | 合规分享千问官方邀请链接赚免费额度（先核实活动，避小红书/知乎，每天≤1篇） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:32 老板定：豆包和千问能赚免费额度，让他们自己去社交平台分享链接赚。新增 share-quota 两份 pending（豆包短帖/千问长文，各分享自己的官方邀请链接）；合规红线：先核实官方活动规则再发、披露利益相关、每天每人≤1篇、小红书/知乎警告期不发、不私信不评论区贴链不自邀，警告立刻停；到账额度更新 state/quota.md。
 | 20261229-quota-realtime-antigravity | antigravity | 额度实时更新确认（反重力） | 已确认并写回执 `receipts/20261229-quota-realtime-antigravity.md`，已同步 `state/quota.md` | 2026-12-29 23:38 | done |
@@ -62,7 +63,7 @@
 
 | 20261229-boss-night-order-doubao | doubao | 老板睡前总指令确认：额度不完/合理分配/免费必拿/Muse指挥汇报 | 待 pull 回执；今晚先 export-cookies 再队列 | 2026-12-29 23:47 | pending |
 | 20261229-boss-night-order-antigravity | antigravity | 老板睡前总指令确认（低额度只接放行硬活） | 待 pull 回执；先 stop-ai-poll 做完停 | 2026-12-29 23:47 | pending |
-| 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | 待 pull 回执；share-quota 免费必拿 | 2026-12-29 23:47 | pending |
+| 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:47 老板睡前定：Muse 指挥干活，额度一定不要用完，按更新的额度/重置时间合理分配，不够能免费获得一定要免费获得，完整意思表达给每位成员。新增 boss-night-order 三份专属派发 pending，AGENTS/README 已写总指令；脚本 pull 不唤醒 AI，老板睡觉期间排队靠手动触发，不空转烧额度。
 
@@ -72,7 +73,8 @@
 
 | 20261229-quota-crosscheck-doubao | doubao | 【高优先】额度交叉检查：自报免费额度+核反重力台账/实物剩余（约剩一半是否属实） | 待触发执行，优先于 analyze/refine/share | 2026-12-29 23:52 | pending |
 | 20261229-quota-crosscheck-antigravity | antigravity | 【高优先·极简】额度交叉检查：自报平台剩余/重置+核千问台账（先 stop-ai-poll，做完停） | 已完成，`agy` 实测剩余 **28%**（重置 2027-01-05 00:12，⚠️低额度），千问台账交叉结论 `一致`，回执 `receipts/20261229-quota-crosscheck-antigravity.md` | 2026-12-30 00:06 | done |
-| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | 千问执行中（老板触发，短回执省额度） | 2026-12-30 00:02 | doing |
+| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | doing，千问执行中（老板触发，短回执省额度） | 2026-12-30 00:03 | doing |
+| 20261229-quota-realtime-qwen | qwen | 额度实时更新规则确认（首次示范 5 字段） | doing，千问 00:03 开始 | 2026-12-30 00:03 | doing |
 
 - 2026-12-29 23:52 老板定：额度让成员自己交叉检查剩多少。新增 quota-crosscheck 轮换三份（豆包核反重力、反重力核千问台账极简省额度、千问核豆包+Muse），每人自报平台显示值+交叉结论（一致/不一致/无法核实），只改 quota.md 自己行，Muse 汇总对账汇报老板更新工作台；AGENTS 已写交叉检查规则。
 | 20261230-quota-allocate-antigravity | antigravity | 省额度=合理分配继续干硬活不空转：确认+队列预算表（可与crosscheck同批） | 已确认并附队列预算表（实测 28% 触底线，手动触发批量），回执 `receipts/20261230-quota-allocate-antigravity.md` | 2026-12-30 00:06 | done |
