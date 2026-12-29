@@ -97,6 +97,7 @@
 
 - 2026-12-30 00:44 老板定：反重力干活也要自动，但不能超过自己的额度。新增 auto-work-antigravity：脚本pull写旗标零消耗、AI定时≥60分钟无旗标立刻结束、开工前agy usage实测、20%硬底线停接转派、每日预算约1.3%不透支；队列按序自动执行硬活，solo一次一条。
 - 2026-12-30 00:46 antigravity：同批完成 `boss-night-order-antigravity`、`analyze-rules-antigravity`、`review-all-tasks-antigravity`（极简合并省额度）；`agy usage --json` 实测剩余 **17%**（已低于 20% 硬底线，重置 2027-01-05 00:12），`local-fourbody-antigravity`/`refine-antigravity`/`auto-work-antigravity` 保持 `pending` 暂停等重置或 Hub 拍板。
-| 20261230-auto-work-doubao | doubao | 自动干活不用盯电脑：脚本旗标+豆包定时30分钟见旗标才醒，队列wake-qwen→review-all→新pending自动续跑，额度实查不用Pro/生视频 | 待触发配置（配置后全自动） | 2026-12-30 00:49 | pending |
+| 20261230-auto-work-doubao | doubao | 自动干活不用盯电脑：脚本旗标+豆包定时见旗标才醒，队列wake-qwen→review-all→新pending自动续跑，额度实查不用Pro/生视频 | done：旗标机制+定时任务（平台最小间隔1h，按60分钟）已落地，回执 `receipts/20261230-auto-work-doubao.md` | 2026-12-30 00:49 | done |
 
 - 2026-12-30 00:49 老板定：给豆包指令以后不用盯电脑也能自动。新增 auto-work-doubao：脚本pull写旗标零消耗、豆包定时30分钟无旗标立刻结束、防重复一次一条、blocked不停整队、额度实查（老板质疑非零免费）、插电不睡眠只改一项；本条手动触发配置一次，之后自动执行新派发，Muse定时查回执反馈老板。
+- 2026-12-30 01:21 doubao：`20261230-auto-work-doubao` done。脚本 `D:\_tools\tribody-pull.ps1` 新增仓库旗标 `work\doubao-pending.flag`；AI 定时任务每小时 07 分见旗标才醒、无旗标立即结束，指令含防重复/队列顺序/额度闸门；平台最小间隔 1h（30 分钟不可达，按 60 分钟）；本地无额度计量入口，剩余/重置未知；电源高性能永不睡眠未改。

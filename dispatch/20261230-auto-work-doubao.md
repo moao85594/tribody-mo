@@ -9,7 +9,7 @@ route_reason: "老板 2026-12-30 00:49 定：给豆包一个指令，让他以�
 quota_estimate: "低：一次配置+短回执；之后自动执行按每条派发估算，不用Pro/生视频"
 quota_limit: "免费档内跑；开工前实查豆包额度/消耗显示（老板质疑不是零免费，不许只写免费），若有计量额度则预留底线、触限停接回执blocked，不充值不用Pro/生视频（派发未标注）"
 time_limit: "30m（本次配置）；之后每条自动任务按其派发time_limit"
-status: pending
+status: done
 created_by: muse
 ---
 
