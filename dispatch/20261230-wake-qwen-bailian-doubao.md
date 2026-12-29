@@ -10,7 +10,7 @@ quota_estimate: "免费（豆包免费，不用 Pro/生视频；千问测试只�
 quota_limit: "豆包免费；千问只许百炼免费额度，禁止付费扣款/充值/自动续费"
 time_limit: "20m"
 priority: high
-status: pending
+status: blocked
 created_by: muse
 ---
 

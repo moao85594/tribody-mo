@@ -82,9 +82,10 @@
 
 - 2026-12-30 00:02 老板纠正：反重力省额度是合理分配，不是不干活。新增 quota-allocate-antigravity：继续识别派发接硬活，禁AI轮询/不并行/预留底线/按重置摊分，队列按序干（crosscheck→本派发→boss-night+analyze合并→local-fourbody/refine等豆包前置）。
 - 2026-12-30 00:02 qwen：quota-crosscheck-qwen 开始执行（老板 00:00 指令触发：定时自动 pull 执行派发回执、省额度）。
-| 20261230-wake-qwen-bailian-doubao | doubao | 【高优先】唤醒千问接入百炼免费额度：核实千问客户端有无自定义API入口，老板本人粘Key，极小测试扣免费额度后触发千问先做crosscheck回执；无入口回执替代方案不硬填不充值 | 待触发执行，插队优先于share/analyze/refine | 2026-12-30 00:26 | pending |
+| 20261230-wake-qwen-bailian-doubao | doubao | 【高优先】唤醒千问接入百炼免费额度：核实千问客户端有无自定义API入口，老板本人粘Key，极小测试扣免费额度后触发千问先做crosscheck回执；无入口回执替代方案不硬填不充值 | blocked：结论 C（聊天外壳无入口；内嵌 SDK 理论可走百炼兼容端点但需老板给 Key+重启验证），回执 `receipts/20261230-wake-qwen-bailian-doubao.md` | 2026-12-30 00:26 | blocked |
 
 - 2026-12-30 00:26 老板报千问没额度、刚领百炼免费额度，定让豆包唤醒千问一会。新增 wake-qwen-bailian-doubao 高优先：豆包免费唤醒核实入口（百炼API免费额度与千问积分不互通，无入口不硬填），Key只老板本人创建粘贴豆包不碰，测试只扣免费额度不充值，恢复后千问先做一条crosscheck回执。
+- 2026-12-30 00:58 doubao：`20261230-wake-qwen-bailian-doubao` blocked（结论 C）。聊天 GUI 外壳无自定义 API/服务商入口；内嵌智能体宿主 SDK 支持 DASHSCOPE_API_KEY+QWEN_AGENT_BASE_URL 走百炼兼容端点，但本机无持久化配置/菜单，需老板创建通用 Key 并授权重启后验证；未接入、未充值、未跑队列，替代方案见回执。
 - 2026-12-30 00:10 qwen（主会话）：quota-crosscheck-qwen done（消耗低）；省额度机制落地：TribodyQwenPull 纯脚本每10分钟 pull+写旗标 work/qwen-pending.flag，AI 定时任务见旗标才执行、无旗标立即结束。注意：00:05 另一千问会话已把 7 条队列置 doing（commit 3797f93），主会话不重复执行 doing 中的派发，防双会话烧积分；后续以回执落地为准对账。
 - 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。
 | 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | 待触发执行 | 2026-12-30 00:40 | pending |
