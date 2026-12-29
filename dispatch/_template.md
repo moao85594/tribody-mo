@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: doubao   # doubao 主力执行(免费,本地文件/文案/批量) | gemini 硬活(付费,代码/视频/脚本);能给豆包先给豆包
+assignee: doubao   # doubao 主力执行(免费,本地文件/文案/批量) | antigravity 反重力硬活(付费,内用Gemini模型,代码/视频/脚本);能给豆包先给豆包
 status: pending    # pending | doing | done | blocked
 created_by: muse
 ---

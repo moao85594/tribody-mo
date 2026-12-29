@@ -1,6 +1,6 @@
 ---
 id: YYYYMMDD-HHMM-slug
-assignee: gemini
+assignee: doubao   # doubao | antigravity
 status: done       # done | blocked
 ---
 
