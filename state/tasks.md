@@ -42,3 +42,9 @@
 | 20261229-refine-qwen | qwen | 四体完善第3段：文档完善汇总核查 | 待 pull 执行 | 2026-12-29 23:27 | pending |
 
 - 2026-12-29 23:27 老板确认汇总并要求成员完善指令自己做好：三体改四体千问、一个文件夹D盘禁C盘、参考开源AFangTeam/TriBody-Agents、网页手机电脑实时看谁干活。新增 refine 三段流水线 pending，与 local-fourbody 配合不重复。
+
+| 20261229-analyze-rules-doubao | doubao | 圆桌分析老板规则回执意见（执行视角） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+| 20261229-analyze-rules-antigravity | antigravity | 圆桌分析老板规则回执意见（省额度硬活视角，短回执） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+| 20261229-analyze-rules-qwen | qwen | 圆桌分析老板规则回执意见（规则汇总条款草案） | 待 pull 执行，排队在现有 pending 后 | 2026-12-29 23:29 | pending |
+
+- 2026-12-29 23:29 老板定：以后任务 Muse 派指令或交能听懂话的人分配，也要参考成员意见；这些话让每位成员都分析一下。新增 analyze-rules 圆桌三份 pending（豆包执行/反重力省额度/千问汇总），只出意见不改规则正文，Muse 汇总后老板确认再合并；额度低上限防圆桌烧额度。

@@ -19,3 +19,4 @@
 - 2026-12-29 23:17 老板定文件夹与垃圾规则：所有沟通只在 D:\\tribody-mo 一个文件夹内（dispatch/receipts/state），三位共用不各自 clone；不在桌面/C盘/下载/文档/D盘其他目录产生垃圾，中间文件只放 D:\\tribody-mo\\work\\<任务id>\\ 并在任务结束清理，work/ 不 push；AGENTS/README/.gitignore 已更新，三份 folder-rule 确认派发待回执。
 - 2026-12-29 23:21 老板定 C 盘禁令：豆包/反重力/千问任何新建/下载/缓存/临时/日志/截图/脚本/交付物都不要放 C 盘，只放 D:\\tribody-mo（中间产物 work/<任务id>/）；工具默认写 C 盘须先改目录，改不了回执 blocked；仓库外路径须老板明确例外。三份 c-drive-rule 确认派发待回执。
 - 2026-12-29 23:23 老板定：电脑本地三体系统（127.0.0.1:8765 TriBody 监控台）改四体千问版。已派流水线三段：dispatch/20261229-local-fourbody-doubao.md（定位盘点备份）、-antigravity.md（代码页面，产物 D:\tribody-mo\system）、-qwen.md（文档核查）；D 盘不 C 盘、一个文件夹，原目录只读不删，旧 local-upgrade 入口作废防重复。
+- 2026-12-29 23:29 老板定派单与意见规则：每条指令运用四体、10分钟汇总做前确认、额度合理分配能省就省并学网上省额度、Muse 派指令或交能听懂话的人分配、参考成员意见。已派 analyze-rules 圆桌三份（豆包/反重力/千问各分析回执），Muse 汇总、老板确认后再改规则正文。
