@@ -17,3 +17,4 @@
 - 2026-12-29 23:31 Muse：老板定额度实时更新，每次做完任务同批更新回执+本表，新增三份 quota-realtime 确认派发 pending。
 - 2026-12-29 23:38 Muse 紧急：老板报告反重力额度掉一半，AI 轮询检查耗额度；已派 stop-ai-poll-antigravity 停 AI cron 改脚本 pull，反重力标低额度、pending 暂停。
 - 2026-12-29 23:47 Muse：老板睡前总指令额度不完/按重置时间合理分配/免费必拿；反重力维持低额度约剩一半只接放行硬活，豆包免费先行，千问待报积分重置，三份 boss-night-order 确认派发 pending。
+- 2026-12-29 23:52 Muse：老板定额度交叉检查，轮换互核剩余（豆包核反重力、反重力核千问、千问核豆包+Muse），三份 quota-crosscheck 派发 pending，待回执对账。

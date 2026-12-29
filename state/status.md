@@ -25,3 +25,4 @@
 - 2026-12-29 23:44 老板已登录好，派豆包导出抖音/YouTube/X cookie（dispatch/20261229-export-cookies-doubao.md）：只存 D:\tribody-mo\work\20261229-export-cookies-doubao\private\，凭据不 push、回执只报条数/域名/大小，等老板本人把文件发给 Muse 导入。
 - 2026-12-29 23:47 老板睡前总指令：Muse 指挥三位干活老板睡觉；额度一定不要用完（预留底线、低额度停接转派、能省就省禁 AI 轮询），按 state/quota.md 更新的剩余/重置/更新时间合理分配错峰（快重置剩多优先、免费先行、反重力约剩一半只接硬活），额度不够能免费获得一定要合规去拿（豆包/千问官方邀请/活动，share-quota 已派，到账更新 quota），进度回执及时汇报老板。已派 dispatch/20261229-boss-night-order-doubao|antigravity|qwen.md 三份完整版确认，AGENTS/README 同步。
 - 2026-12-29 23:50 老板定：关掉 ChatGPT 桌面软件、只保留网页版，交给成员做。已派 dispatch/20261229-close-chatgpt-app-doubao.md（豆包免费本地执行）：关进程+关自启、验证无进程、网页版可打开不动登录态，不卸载不删数据，卸载与否等老板确认。
+- 2026-12-29 23:52 老板定额度交叉检查：成员轮换互核剩余（豆包核反重力约剩一半是否属实、反重力极简自报+核千问台账、千问自报积分+核豆包/Muse台账），已派 dispatch/20261229-quota-crosscheck-doubao|antigravity|qwen.md，结论回执后 Muse 对账汇报更新工作台；脚本 pull 不唤醒 AI，需老板/Hub 触发。
