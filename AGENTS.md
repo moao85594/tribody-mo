@@ -27,3 +27,9 @@
 - 不点短信验证码；遇验证/登录拦截停下回执 `blocked`。
 - 凭据绝不 push 本仓库、不写回执。
 - 不删用户文件；破坏性操作先报备。
+
+## 协作模式（2026-12-29 借 octo/sharednet 思想改善，不装第三方平台）
+每条派发必选 `mode`，默认 `solo` 省额度：
+- `solo` 单人做完；`roundtable` 多人出观点 Hub 拍板一人落笔；`critic` 生成→异人评审打回改一轮；`pipeline` 分段交接（participants 写顺序/交付物）；`split` 拆子任务并行 Hub 汇总；`swarm` 同题多版择优（最烧额度，须 Hub 批准+写死上限）。
+**生成审核不同人**：派发 `generator` ≠ `reviewer`，默认 Muse 验收；生成者自检不算验收，reviewer 按可机验验收标准逐条勾选写证据。
+**上限熔断**：派发必写 `time_limit` + `quota_limit`，任一触顶停下回执 blocked（进度/已耗/卡点）；同错重试≤2、返工≤2轮，超了报 Hub，不空转。
