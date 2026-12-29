@@ -9,7 +9,7 @@ mkdir -p "$REPO/work"
 cd "$REPO" || exit 1
 {
   echo "=== $(date '+%F %T') host=$(hostname) ==="
-  git pull --ff-only 2>&1 || { echo "pull失败，重试一次"; git pull --ff-only 2>&1; }
+  git -c rebase.autoStash=true pull --rebase 2>&1 || { echo "pull失败，重试一次"; git -c rebase.autoStash=true pull --rebase 2>&1; }
   PENDING=$(for f in dispatch/*.md; do
     grep -q 'assignee: qwen' "$f" 2>/dev/null && grep -q 'status: pending' "$f" 2>/dev/null && echo "$f"
   done)
