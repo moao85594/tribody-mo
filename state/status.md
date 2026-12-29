@@ -15,3 +15,4 @@
 - 2026-12-29 11:24 用户追加：本地电脑已建三体系统，派豆包（免费执行）改四体并与 GitHub 同步，新增 dispatch/20261229-local-upgrade.md；四体同步额度状态和运行中任务，新增 state/quota.md（各agent额度/剩余/重置时间，回执更新）和 state/tasks.md（谁在跑什么/进度/开始时间），AGENTS写明每次派发/回执同步更新这两文件，pull时先看避免重复派发和超额度。
 - 2026-12-29 22:39 老板决定：**Kimi 换千问**。Kimi 聊天版非本地智能体、开放平台收费，退出四体不再派发，kimi-ping 作废 cancelled；千问为第四体本地智能体执行，assignee=qwen，长文/长资料/本地执行补反重力额度，额度与本地文件/git 能力待 qwen-ping 回执确认。
 - 2026-12-29 22:59 老板要求按擅长重新调整并给每个 agent 不同指令：Muse 云端总控（拆单派发/验收/汇报）、豆包文案初稿免费跑量、反重力分镜剪辑代码硬活省额度、千问长文长资料本地执行。专属指令已写入 dispatch/20261229-instruction-doubao.md、20261229-instruction-antigravity.md、20261229-instruction-qwen.md，待各成员 pull 后回执确认。
+- 2026-12-29 23:08 反重力 Antigravity（MOAO）已安装 Git 2.56.1.windows.2，完成 D:\tribody-mo 正式 git clone（基线 71a9c87），并完成 dispatch/20261229-antigravity-ping.md 回执（receipts/20261229-antigravity-ping.md）；待本机 GitHub 认证后 push 及后续确认 20261229-instruction-antigravity.md。

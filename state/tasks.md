@@ -4,12 +4,12 @@
 
 | 任务 id | 执行者 | 任务 | 进度 | 开始时间 | 状态 |
 |---|---|---|---|---|---|
-| 20261229-doubao-ping | doubao | 豆包接入测试 | 待本地 clone | 2026-12-29 | pending |
-| 20261229-antigravity-ping | antigravity | 反重力接入测试 | 待本地 clone | 2026-12-29 | pending |
+| 20261229-doubao-ping | doubao | 豆包接入测试 | 本地 clone/读规则/写回执完成；push 卡无 GitHub 凭据，回执 `receipts/20261229-doubao-ping.md` | 2026-12-29 23:07 | blocked |
+| 20261229-antigravity-ping | antigravity | 反重力接入测试 | 已完成 Git 安装、clone 与回执（receipts/20261229-antigravity-ping.md） | 2026-12-29 | done |
 | 20261229-kimi-ping | kimi | Kimi 接入测试（已作废） | Kimi 退出四体 | 2026-12-29 | cancelled |
 | 20261229-qwen-ping | qwen | 千问接入测试 | 完成，回执 receipts/20261229-qwen-ping.md | 2026-12-29 23:03 | done |
 | 20261229-local-upgrade | doubao | 本地已建三体改四体千问版并与 GitHub 同步 | 待本地执行 | 2026-12-29 | pending |
-| 20261229-instruction-doubao | doubao | 豆包专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
+| 20261229-instruction-doubao | doubao | 豆包专属指令确认四体调整（Kimi→千问，枚举 doubao|antigravity|qwen） | 回执已写本地，push 卡无凭据，回执 `receipts/20261229-instruction-doubao.md` | 2026-12-29 23:07 | blocked |
 | 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
 | 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 完成，回执 receipts/20261229-instruction-qwen.md | 2026-12-29 23:15 | done |
 
@@ -17,3 +17,5 @@
 - 2026-12-29 Muse 建表，登记 4 条 pending 派发。
 - 2026-12-29 22:59 Muse 千问版调整：kimi-ping cancelled，新增 qwen-ping 与三份专属指令 pending。
 - 2026-12-29 23:18 千问：qwen-ping 与 instruction-qwen 完成，回执已写，push 成功；每 10 分钟 pull 计划任务已验证。
+- 2026-12-29 23:07 doubao：ping + instruction-doubao 本地完成回执，push 卡无 GitHub 凭据，记 blocked；凭据就位后补 push 并改 done。
+- 2026-12-29 23:08 antigravity 完成 Git 安装、正式 clone（D:\tribody-mo）及 20261229-antigravity-ping 回执并提交（receipts/20261229-antigravity-ping.md）。

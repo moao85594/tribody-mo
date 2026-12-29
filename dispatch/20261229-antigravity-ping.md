@@ -3,7 +3,7 @@ id: 20261229-antigravity-ping
 assignee: antigravity
 route_reason: 接入测试；反重力硬活特长，额度省着用
 quota_estimate: 低（仅接入测试）
-status: pending
+status: done
 created_by: muse
 ---
 
