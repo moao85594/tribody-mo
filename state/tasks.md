@@ -64,3 +64,7 @@
 | 20261229-boss-night-order-qwen | qwen | 老板睡前总指令确认（先报积分/重置） | 待 pull 回执；share-quota 免费必拿 | 2026-12-29 23:47 | pending |
 
 - 2026-12-29 23:47 老板睡前定：Muse 指挥干活，额度一定不要用完，按更新的额度/重置时间合理分配，不够能免费获得一定要免费获得，完整意思表达给每位成员。新增 boss-night-order 三份专属派发 pending，AGENTS/README 已写总指令；脚本 pull 不唤醒 AI，老板睡觉期间排队靠手动触发，不空转烧额度。
+
+| 20261229-close-chatgpt-app-doubao | doubao | 【今晚优先小活】关掉 ChatGPT 桌面软件+关开机自启，只保留网页版（不卸载不删数据，网页版确认可打开不动登录态） | 待 pull 执行，优先于 share-quota/analyze/refine 排队 | 2026-12-29 23:50 | pending |
+
+- 2026-12-29 23:50 老板定：把 ChatGPT 软件关掉、只保留网页版，交给成员执行。新增 close-chatgpt-app-doubao 高优先小活：豆包正常关闭桌面软件并关开机自启/后台常驻，验证进程已无，确认网页版 chatgpt.com 可打开且不动登录态；不卸载不删文件不强杀，是否彻底卸载回执未决等老板确认。
