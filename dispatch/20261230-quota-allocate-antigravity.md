@@ -9,7 +9,7 @@ route_reason: "老板 2026-12-30 00:02 纠正：省额度是合理分配，不�
 quota_estimate: "低：一次短回执确认+队列预算表，不跑代码不并行子Agent"
 quota_limit: "低，短回执≤1000字；超限停下回执 blocked"
 time_limit: "20m"
-status: pending
+status: done
 created_by: muse
 ---
 

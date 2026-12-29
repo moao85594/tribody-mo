@@ -71,10 +71,11 @@
 - 2026-12-29 23:50 老板定：把 ChatGPT 软件关掉、只保留网页版，交给成员执行。新增 close-chatgpt-app-doubao 高优先小活：豆包正常关闭桌面软件并关开机自启/后台常驻，验证进程已无，确认网页版 chatgpt.com 可打开且不动登录态；不卸载不删文件不强杀，是否彻底卸载回执未决等老板确认。
 
 | 20261229-quota-crosscheck-doubao | doubao | 【高优先】额度交叉检查：自报免费额度+核反重力台账/实物剩余（约剩一半是否属实） | 待触发执行，优先于 analyze/refine/share | 2026-12-29 23:52 | pending |
-| 20261229-quota-crosscheck-antigravity | antigravity | 【高优先·极简】额度交叉检查：自报平台剩余/重置+核千问台账（先 stop-ai-poll，做完停） | 待触发执行，其他 pending 继续暂停 | 2026-12-29 23:52 | pending |
-| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | 待触发执行，优先于 analyze/refine | 2026-12-29 23:52 | pending |
+| 20261229-quota-crosscheck-antigravity | antigravity | 【高优先·极简】额度交叉检查：自报平台剩余/重置+核千问台账（先 stop-ai-poll，做完停） | 已完成，`agy` 实测剩余 **28%**（重置 2027-01-05 00:12，⚠️低额度），千问台账交叉结论 `一致`，回执 `receipts/20261229-quota-crosscheck-antigravity.md` | 2026-12-30 00:06 | done |
+| 20261229-quota-crosscheck-qwen | qwen | 【高优先】额度交叉检查：自报剩余积分/重置+核豆包实物+Muse 台账完整性 | 千问执行中（老板触发，短回执省额度） | 2026-12-30 00:02 | doing |
 
 - 2026-12-29 23:52 老板定：额度让成员自己交叉检查剩多少。新增 quota-crosscheck 轮换三份（豆包核反重力、反重力核千问台账极简省额度、千问核豆包+Muse），每人自报平台显示值+交叉结论（一致/不一致/无法核实），只改 quota.md 自己行，Muse 汇总对账汇报老板更新工作台；AGENTS 已写交叉检查规则。
-| 20261230-quota-allocate-antigravity | antigravity | 省额度=合理分配继续干硬活不空转：确认+队列预算表（可与crosscheck同批） | 待触发执行；pending队列按序解除暂停 | 2026-12-30 00:02 | pending |
+| 20261230-quota-allocate-antigravity | antigravity | 省额度=合理分配继续干硬活不空转：确认+队列预算表（可与crosscheck同批） | 已确认并附队列预算表（实测 28% 触底线，手动触发批量），回执 `receipts/20261230-quota-allocate-antigravity.md` | 2026-12-30 00:06 | done |
 
 - 2026-12-30 00:02 老板纠正：反重力省额度是合理分配，不是不干活。新增 quota-allocate-antigravity：继续识别派发接硬活，禁AI轮询/不并行/预留底线/按重置摊分，队列按序干（crosscheck→本派发→boss-night+analyze合并→local-fourbody/refine等豆包前置）。
+- 2026-12-30 00:02 qwen：quota-crosscheck-qwen 开始执行（老板 00:00 指令触发：定时自动 pull 执行派发回执、省额度）。

@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | Muse（云端中枢） | 免费额度 | 未知 | 未知 | 2026-12-29 | 能干的先干，省反重力 |
 | 豆包（本地） | 免费 | 免费跑量 | — | 2026-12-29 | 批量/日常/中文短文案优先；生视频/Pro 耗额度，派发未标注不用 |
-| 反重力 Antigravity（本地，内用 Gemini） | 付费，已充值 | 约一半（老板 23:38 报告）/未知 ⚠️低额度 | 未知 | 2026-12-29 23:58 | AI轮询(task-166)已停，改计划任务 `\TribodyScriptPull-Antigravity` 纯脚本pull；完成 `20261229-quota-realtime-antigravity` 与 `20261229-stop-ai-poll-antigravity`（消耗：低，估算）；老板00:02纠正省额度=合理分配不是停工，队列按序继续干硬活不空转，预留底线 |
+| 反重力 Antigravity（本地，内用 Gemini） | 付费，已充值 | **28% 剩余**（已用 72%，`agy usage` 实测）⚠️低额度（触 20-30% 底线） | 2027-01-04T16:12:05Z（北京 2027-01-05 00:12） | 2026-12-30 00:06 | 完成 `quota-crosscheck-antigravity` + `quota-allocate-antigravity`（极低/低，平台显示）；纯脚本 `\TribodyScriptPull-Antigravity` pull；距底线仅余~8%，硬活按序省用 |
 | 千问（本地智能体，2026-12-29 22:39 替代 Kimi） | 积分制付费 | 剩余积分未知；ping+指令确认低消耗 | 未知 | 2026-12-29 23:18 | 中文长文/长资料整理/本地执行，补反重力额度；能力已 ping 确认：本地文件/git/定时可用，不付款不点验证码 |
 
 ## 更新记录
@@ -21,3 +21,4 @@
 - 2026-12-29 23:52 Muse：老板定额度交叉检查，轮换互核剩余（豆包核反重力、反重力核千问、千问核豆包+Muse），三份 quota-crosscheck 派发 pending，待回执对账。
 - 2026-12-29 23:58 antigravity：`20261229-stop-ai-poll-antigravity` done；AI轮询 `task-166` 已停并建纯脚本计划任务 `\TribodyScriptPull-Antigravity`；本次消耗：低（估算，未超限）；剩余：约一半（老板报告）/未知 ⚠️低额度；重置：未知。
 - 2026-12-30 00:02 Muse：老板纠正反重力省额度=合理分配继续干活；派 quota-allocate-antigravity 给预算表，pending 按序解除暂停。
+- 2026-12-30 00:06 antigravity：`20261229-quota-crosscheck-antigravity` + `20261230-quota-allocate-antigravity` done；`agy.exe usage --json` 实测剩余 **28%**（已用 72%，⚠️低额度，重置 `2027-01-05 00:12` Asia/Shanghai）；千问台账交叉结论：`一致`（均标未知缺重置）。

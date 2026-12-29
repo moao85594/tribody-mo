@@ -1,7 +1,7 @@
 ---
 id: 20261229-quota-crosscheck-antigravity
 assignee: antigravity
-status: pending
+status: done
 mode: critic
 generator: antigravity
 reviewer: muse
