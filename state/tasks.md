@@ -88,7 +88,7 @@
 - 2026-12-30 00:58 doubao：`20261230-wake-qwen-bailian-doubao` blocked（结论 C）。聊天 GUI 外壳无自定义 API/服务商入口；内嵌智能体宿主 SDK 支持 DASHSCOPE_API_KEY+QWEN_AGENT_BASE_URL 走百炼兼容端点，但本机无持久化配置/菜单，需老板创建通用 Key 并授权重启后验证；未接入、未充值、未跑队列，替代方案见回执。
 - 2026-12-30 00:10 qwen（主会话）：quota-crosscheck-qwen done（消耗低）；省额度机制落地：TribodyQwenPull 纯脚本每10分钟 pull+写旗标 work/qwen-pending.flag，AI 定时任务见旗标才执行、无旗标立即结束。注意：00:05 另一千问会话已把 7 条队列置 doing（commit 3797f93），主会话不重复执行 doing 中的派发，防双会话烧积分；后续以回执落地为准对账。
 - 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。
-| 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | 待触发执行 | 2026-12-30 00:40 | pending |
+| 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | done：44 条对账（26 done/3 blocked/14 pending/1 cancelled），回执 `receipts/20261230-review-all-tasks-doubao.md` | 2026-12-30 02:15 | done |
 | 20261230-review-all-tasks-antigravity | antigravity | 全量复查硬活段极简核（pending四条前置/预算/触发，≤800字可同批） | 已完成极简核（同批合并），回执 `receipts/20261230-review-all-tasks-antigravity.md` | 2026-12-30 00:46 | done |
 | 20261230-review-all-tasks-qwen | qwen | 全量复查文档段核（队列对账/文档过期/额度实报，百炼恢复后） | 待额度恢复 | 2026-12-30 00:40 | pending |
 
@@ -101,3 +101,4 @@
 
 - 2026-12-30 00:49 老板定：给豆包指令以后不用盯电脑也能自动。新增 auto-work-doubao：脚本pull写旗标零消耗、豆包定时30分钟无旗标立刻结束、防重复一次一条、blocked不停整队、额度实查（老板质疑非零免费）、插电不睡眠只改一项；本条手动触发配置一次，之后自动执行新派发，Muse定时查回执反馈老板。
 - 2026-12-30 01:21 doubao：`20261230-auto-work-doubao` done。脚本 `D:\_tools\tribody-pull.ps1` 新增仓库旗标 `work\doubao-pending.flag`；AI 定时任务每小时 07 分见旗标才醒、无旗标立即结束，指令含防重复/队列顺序/额度闸门；平台最小间隔 1h（30 分钟不可达，按 60 分钟）；本地无额度计量入口，剩余/重置未知；电源高性能永不睡眠未改。
+- 2026-12-30 02:16 doubao：`20261230-review-all-tasks-doubao` done。全量对账 44 条（done 26 / blocked 3 / pending 14 / cancelled 1）；账实不符 2 类：qwen quota-crosscheck 回执本地 untracked 未入库、多条 qwen 行标 doing 无入库回执；云端事项标待 Muse 自查。三条脚本 pull Ready 零漏跑，AI 定时下次 03:07。
