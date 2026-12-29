@@ -1,0 +1,7 @@
+# 四体中间产物/垃圾不进仓库（2026-12-29 文件夹与垃圾规则）
+work/
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -64,3 +64,11 @@
 - Kimi 退出，千问加入；assignee 枚举 `doubao | antigravity | qwen`。
 - 每位本地成员的专属指令见 dispatch/20261229-instruction-doubao.md、dispatch/20261229-instruction-antigravity.md、dispatch/20261229-instruction-qwen.md，只执行自己那份并回执确认已知道调整。
 - 本地文件放 D 盘；每 10 分钟 git pull；不擅自发布/付款/点短信验证码；凭据绝不 push。
+
+## 文件夹与垃圾规则（2026-12-29 23:17 老板定，每位成员必读）
+
+- **所有沟通只在一个文件夹里进行：`D:\tribody-mo`**（本仓库）。派发只写 `dispatch/`、回执只写 `receipts/`、状态只写 `state/`，三位本地成员（豆包/反重力/千问）共用这同一个文件夹，不各自再 clone 一份、不在别处建沟通文件夹。
+- **不在电脑上产生垃圾**：不在桌面、C 盘、下载、文档或 D 盘其他目录新建四体沟通/任务文件；任务的中间文件、缓存、日志、截图、下载、脚本只放 `D:\tribody-mo\work\<任务id>\`，任务结束清理中间垃圾，只留交付物和回执证据；临时文件用完即删。
+- 确需在仓库外操作（如阿达讲AI项目目录）时，派发里必须明写目标路径；派发没写路径的，一律默认在 `D:\tribody-mo` 内完成。
+- 共用同一文件夹防冲突：操作前先 `git pull`，一次只改自己派发相关的文件，改完立刻 commit + push，不同时改同一文件；pull 冲突停下回执 `blocked`，不强推、不覆盖别人的回执。
+- `work/` 下的中间产物不 push（已写 .gitignore），只有交付物经派发要求才进仓库。

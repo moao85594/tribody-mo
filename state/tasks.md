@@ -13,9 +13,14 @@
 | 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 已完成确认并写入回执（receipts/20261229-instruction-antigravity.md），待老板 moao 认证 push | 2026-12-29 23:16 | done |
 | 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 完成，回执 receipts/20261229-instruction-qwen.md | 2026-12-29 23:15 | done |
 
+| 20261229-folder-rule-doubao | doubao | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+| 20261229-folder-rule-antigravity | antigravity | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+| 20261229-folder-rule-qwen | qwen | 文件夹与垃圾规则确认（沟通只在 D:\tribody-mo） | 待 pull 回执 | 2026-12-29 23:17 | pending |
+
 ## 更新记录
 - 2026-12-29 Muse 建表，登记 4 条 pending 派发。
 - 2026-12-29 22:59 Muse 千问版调整：kimi-ping cancelled，新增 qwen-ping 与三份专属指令 pending。
 - 2026-12-29 23:18 千问：qwen-ping 与 instruction-qwen 完成，回执已写，push 成功；每 10 分钟 pull 计划任务已验证。
 - 2026-12-29 23:07 doubao：ping + instruction-doubao 完成回执并 push 成功，记 done；10 分钟 pull 计划任务 TribodyGitPull 已固化。
 - 2026-12-29 23:08 antigravity 完成 Git 安装、正式 clone（D:\tribody-mo）及 20261229-antigravity-ping 回执并提交（receipts/20261229-antigravity-ping.md）。
+- 2026-12-29 23:17 老板定文件夹与垃圾规则：沟通只在 D:\\tribody-mo 一个文件夹，不在电脑产生垃圾；AGENTS/README 已写明，新增三份 folder-rule 确认派发 pending。
