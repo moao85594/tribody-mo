@@ -81,3 +81,6 @@
 
 - 2026-12-30 00:02 老板纠正：反重力省额度是合理分配，不是不干活。新增 quota-allocate-antigravity：继续识别派发接硬活，禁AI轮询/不并行/预留底线/按重置摊分，队列按序干（crosscheck→本派发→boss-night+analyze合并→local-fourbody/refine等豆包前置）。
 - 2026-12-30 00:02 qwen：quota-crosscheck-qwen 开始执行（老板 00:00 指令触发：定时自动 pull 执行派发回执、省额度）。
+| 20261230-wake-qwen-bailian-doubao | doubao | 【高优先】唤醒千问接入百炼免费额度：核实千问客户端有无自定义API入口，老板本人粘Key，极小测试扣免费额度后触发千问先做crosscheck回执；无入口回执替代方案不硬填不充值 | 待触发执行，插队优先于share/analyze/refine | 2026-12-30 00:26 | pending |
+
+- 2026-12-30 00:26 老板报千问没额度、刚领百炼免费额度，定让豆包唤醒千问一会。新增 wake-qwen-bailian-doubao 高优先：豆包免费唤醒核实入口（百炼API免费额度与千问积分不互通，无入口不硬填），Key只老板本人创建粘贴豆包不碰，测试只扣免费额度不充值，恢复后千问先做一条crosscheck回执。
