@@ -6,8 +6,13 @@
 |---|---|---|---|---|---|
 | 20261229-doubao-ping | doubao | 豆包接入测试 | 待本地 clone | 2026-12-29 | pending |
 | 20261229-antigravity-ping | antigravity | 反重力接入测试 | 待本地 clone | 2026-12-29 | pending |
-| 20261229-kimi-ping | kimi | Kimi 接入测试 | 待本地 clone | 2026-12-29 | pending |
-| 20261229-local-upgrade | doubao | 本地已建三体改四体并与 GitHub 同步 | 待本地执行 | 2026-12-29 | pending |
+| 20261229-kimi-ping | kimi | Kimi 接入测试（已作废） | Kimi 退出四体 | 2026-12-29 | cancelled |
+| 20261229-qwen-ping | qwen | 千问接入测试 | 待本地 clone | 2026-12-29 | pending |
+| 20261229-local-upgrade | doubao | 本地已建三体改四体千问版并与 GitHub 同步 | 待本地执行 | 2026-12-29 | pending |
+| 20261229-instruction-doubao | doubao | 豆包专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
+| 20261229-instruction-antigravity | antigravity | 反重力专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
+| 20261229-instruction-qwen | qwen | 千问专属指令确认四体调整 | 待 pull 回执 | 2026-12-29 | pending |
 
 ## 更新记录
 - 2026-12-29 Muse 建表，登记 4 条 pending 派发。
+- 2026-12-29 22:59 Muse 千问版调整：kimi-ping cancelled，新增 qwen-ping 与三份专属指令 pending。

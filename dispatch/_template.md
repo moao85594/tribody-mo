@@ -1,9 +1,9 @@
 ---
 id: YYYYMMDD-HHMM-slug
 mode: solo         # solo | roundtable | critic | pipeline | split | swarm（见下「协作模式」）
-assignee: doubao   # doubao | antigravity | kimi。按特长+额度逐任务选，不固定分工。默认倾向文案→反重力/执行→豆包/长资料·中文长文→Kimi；批量/日常/中文短文案→豆包免费，代码/视频拆分镜→反重力硬活
-participants: []   # 非 solo 时列全参与者及各自段/子任务，如 [doubao:初稿, kimi:审核]
-generator: doubao  # 生成/执行者（muse | doubao | antigravity | kimi）
+assignee: doubao   # doubao | antigravity | qwen。按特长+额度逐任务选，不固定分工。默认倾向文案初稿→豆包/执行→豆包·千问/长资料·中文长文→千问/分镜剪辑·代码→反重力；批量/日常/中文短文案→豆包免费，代码/视频拆分镜→反重力硬活
+participants: []   # 非 solo 时列全参与者及各自段/子任务，如 [doubao:初稿, qwen:审核]
+generator: doubao  # 生成/执行者（muse | doubao | antigravity | qwen）
 reviewer: muse     # 审核/验收者，必须 ≠ generator（生成审核不同人）；默认 Hub Muse 验收
 route_reason: ""   # 为什么派他：特长匹配/额度/排队情况
 quota_estimate: "" # 预估额度消耗：免费 | 低 | 中 | 高 + 说明（反重力付费额度省着用，只接硬活）
@@ -22,7 +22,7 @@ created_by: muse
 - `solo` 单人：默认。一人做完，reviewer 验收。日常小活都用这个，省额度。
 - `roundtable` 圆桌：多人各出观点/方案 → Hub 汇总拍板 → 一人落笔。适合方向/选题/方案分叉；只讨论不并行产出，防重复烧额度。
 - `critic` 评审：generator 产出 → reviewer（≠generator）挑错打回 → 改一轮定稿。适合文案/代码/对外内容；返工最多 2 轮，第 3 轮停下报 Hub。
-- `pipeline` 流水线：分段交接，每段一人、段间写交接文件（如 Kimi 整理资料 → 豆包成稿 → Muse 验收发布）。participants 写清顺序和每段交付物。
+- `pipeline` 流水线：分段交接，每段一人、段间写交接文件（如 千问整理资料 → 豆包成稿 → Muse 验收发布）。participants 写清顺序和每段交付物。
 - `split` 拆分并行：任务拆成互不依赖的子任务并行做 → Hub 汇总合并。适合批量/多平台/多文件；子任务边界写清防撞车。
 - `swarm` 群体探索：多人同题各做一版 → 按验收标准择优。最烧额度，只用于高价值选题/方案，须 Hub 批准并写死 quota_limit/time_limit。
 

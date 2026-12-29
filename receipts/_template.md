@@ -1,7 +1,7 @@
 ---
 id: YYYYMMDD-HHMM-slug
 mode: solo         # 与派发一致：solo | roundtable | critic | pipeline | split | swarm
-assignee: doubao   # doubao | antigravity | kimi
+assignee: doubao   # doubao | antigravity | qwen
 generator: doubao  # 生成/执行者
 reviewer: muse     # 审核/验收者，必须 ≠ generator；验收结论由 reviewer 写/确认
 status: done       # done | blocked
