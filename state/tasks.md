@@ -103,3 +103,6 @@
 - 2026-12-30 01:21 doubao：`20261230-auto-work-doubao` done。脚本 `D:\_tools\tribody-pull.ps1` 新增仓库旗标 `work\doubao-pending.flag`；AI 定时任务每小时 07 分见旗标才醒、无旗标立即结束，指令含防重复/队列顺序/额度闸门；平台最小间隔 1h（30 分钟不可达，按 60 分钟）；本地无额度计量入口，剩余/重置未知；电源高性能永不睡眠未改。
 - 2026-12-30 02:16 doubao：`20261230-review-all-tasks-doubao` done。全量对账 44 条（done 26 / blocked 3 / pending 14 / cancelled 1）；账实不符 2 类：qwen quota-crosscheck 回执本地 untracked 未入库、多条 qwen 行标 doing 无入库回执；云端事项标待 Muse 自查。三条脚本 pull Ready 零漏跑，AI 定时下次 03:07。
 - 2026-12-30 04:02 qwen（旗标触发轮）：正式目录 D:\tribody-mo 同批补入库 8 份回执（quota-realtime/folder/c-drive/boss-night/analyze/crosscheck done，share-quota blocked 缺邀请码+账号，review-all blocked 前置未恢复），修复 02:16 豆包对账指出的「doing 无入库回执」账实不符；local-fourbody-qwen/refine-qwen 继续等反重力第2段前置。千问可执行 pending 清零，剩余排队等非可执行。
+| 20261230-export-youtube-x-cookies-doubao | doubao | 【高优先】老板网页版已登录，重新导出YouTube/X cookie到D盘private（抖音不重复导，凭据不push，回执只报条数/域名/大小/账号名） | 待豆包自动醒执行（每小时见旗标） | 2026-12-30 09:00 | pending |
+
+- 2026-12-30 09:00 老板说网页版登录好了（YouTube/X，抖音此前已登录且cookie已导在private等老板发Claude）。新增 export-youtube-x-cookies-doubao：豆包免费重新导出 youtube_ada.json（确认频道「阿达讲AI」存在与否，没频道不擅自建/改名）+ x_ada.json，只存 D:\tribody-mo\work\20261230-export-youtube-x-cookies-doubao\private\，凭据绝不push不写回执不贴片段，git status实证未进仓库；未登录/验证码/加密导不出该项blocked其余照常，不点验证码不索密码；禁C盘一文件夹，quota字段同批更新。
