@@ -113,3 +113,7 @@
 | 20261230-qwen-activated-resume-qwen | qwen | 【高优先】老板手动激活千问：自报额度/激活方式（不记Key）更新quota千问行，恢复review-all补正文核，local-fourbody/refine等反重力前置不抢跑，share-quota等邀请码不恢复 | doing，千问 09:32 开始（旗标+pull 发现本派发） | 2026-12-30 09:32 | doing |
 
 - 2026-12-30 09:22 老板说千问已手动激活（此前没额度、百炼Key未接，wake blocked 结论C）。新增 qwen-activated-resume-qwen：千问自报当前额度/激活方式类别（绝不索要记录Key凭据值）、更新 quota.md 千问行、恢复前置已满足队列——review-all-tasks-qwen 补正文核；local-fourbody-qwen/refine-qwen 等反重力第2段前置（17%暂停）不抢跑；share-quota-qwen 缺邀请码账号不恢复不发帖。solo一次一条省额度，额度仍零则blocked不充值。
+
+| 20261230-export-youtube-x-close-browser-doubao | doubao | 【高优先】老板授权短暂关Chrome/Edge离线导出YouTube/X cookie到private并复制好文件路径发老板（不强杀不清登录态，导出后重开恢复，凭据不push） | 待豆包自动醒执行（与publish-ada-video同队列一次一条） | 2026-12-30 09:33 | pending |
+
+- 2026-12-30 09:33 老板授权短暂关浏览器导出（选解锁路径1）并补充「让豆包复制好文件发给我」。新增 export-youtube-x-close-browser-doubao：豆包正常关闭Chrome/Edge后离线复制cookie库+DPAPI解密导出 youtube_ada.json/x_ada.json 到 work 本任务 private，导出后重开浏览器恢复页面；不强杀丢数据不清登录态，X先核账号，频道「阿达讲AI」只核实不建不改名；回执给老板可直接打开发送的完整路径文件名提醒发给Muse，凭据不push不写回执值；与publish-ada-video同队列一次一条顺序按旗标，quota同批更新。
