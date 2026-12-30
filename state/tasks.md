@@ -139,9 +139,9 @@
 | 20261230-n8n-docker-review-qwen | qwen | 路径B第2段：独立复核豆包Docker+n8n执行结果（只读抽查落盘/端口/数据/残留/红线/台账） | 待第1段回执 done/blocked 后执行 | 2026-12-30 13:28 | pending |
 
 - 2026-12-30 13:28 老板在赚钱小队工作台选「路径B：改走Docker部署」解锁n8n（放弃VS工具链/npm路线，不降级Node）。Muse派流水线两段：豆包免费执行（预检虚拟化/WSL→Docker Desktop官方安装包签名核对、官方参数本体与WSL数据指D盘防默认落C、免费版不付费不绑卡不登录Hub→官方镜像docker.n8n.io/n8nio/n8n只绑127.0.0.1:5678、数据bind mount D:\n8n-data被E盘备份覆盖、compose+start-n8n.cmd落盘→健康检查/监听/数据落点真验→停容器交老板本人建owner账号→真验通过后清agent残留D:\n8n-app约1.07GB）；千问低耗独立复核待前置。UAC/管理员/重启/WSL功能启用一律blocked等老板本人不代点不擅自重启。向日葵授权/C盘清理排期/上云选型/hayou_tong_mp与_tools补备份源/Docker常驻自启均未拍板不顺手做；E盘每日03:30备份不受影响不改动。反重力17%应急专用不派。
-| 20261230-douyin-ai-prefill-doubao | doubao | 抖音恢复AI干货本地预填停发布前老板手动点（不发海外号码、不删改受限作品不申诉） | 待pull执行（豆包每小时旗标自动醒） | 2026-12-30 14:32 | pending |
+| 20261230-douyin-ai-prefill-doubao | doubao | 抖音恢复AI干货本地预填停发布前老板手动点（不发海外号码、不删改受限作品不申诉） | blocked：浏览器Chrome/Edge前台焦点失败打不开创作者中心；可操作的PC客户端登录个人号 moao(169916114) 与目标号「阿达讲AI」(85342837898) 不匹配；未上传/未填资料/未发布。只读盘点完成拟选第02期。回执 `receipts/20261230-douyin-ai-prefill-doubao.md` | 2026-12-30 15:10 | blocked |
 
 - 2026-12-30 14:31 老板确认抖音恢复发AI干货、不发海外号码题材。派豆包本地预填《AI工具每天省2小时》同题材成片，勾AI声明停发布按钮前老板手动点；不删改受限作品不申诉，通知新警告停。
-| 20261230-douyin-comment-active-doubao | doubao | 抖音评论区活跃：本地低频AI干货评论1-2条不导流不海外号码，警告停 | 待pull执行（豆包每小时旗标自动醒） | 2026-12-30 14:32 | pending |
+| 20261230-douyin-comment-active-doubao | doubao | 抖音评论区活跃：本地低频AI干货评论1-2条不导流不海外号码，警告停 | blocked：同 ai-prefill 卡点——浏览器前台焦点失败、PC客户端为个人号 moao 与目标号不匹配；未发评论未互动。回执 `receipts/20261230-douyin-comment-active-doubao.md` | 2026-12-30 15:18 | blocked |
 
 - 2026-12-30 14:32 老板要求去抖音评论区活跃一下。派豆包本地低频AI干货评论1-2条，先查通知新警告停，不导流不海外号码不删改受限作品不申诉。

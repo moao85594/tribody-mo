@@ -9,7 +9,7 @@ route_reason: "本地已登录浏览器预填是豆包特长且免费；抖音�
 quota_estimate: "免费（不用Pro/生视频）"
 quota_limit: "豆包免费；触计量底线停blocked不充值"
 time_limit: "45m"
-status: pending
+status: blocked
 created_by: muse
 ---
 
