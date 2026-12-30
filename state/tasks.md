@@ -117,3 +117,10 @@
 - 2026-12-30 09:33 老板授权短暂关浏览器导出（选解锁路径1）并补充「让豆包复制好文件发给我」。新增 export-youtube-x-close-browser-doubao：豆包正常关闭Chrome/Edge后离线复制cookie库+DPAPI解密导出 youtube_ada.json/x_ada.json 到 work 本任务 private，导出后重开浏览器恢复页面；不强杀丢数据不清登录态，X先核账号，频道「阿达讲AI」只核实不建不改名；回执给老板可直接打开发送的完整路径文件名提醒发给Muse，凭据不push不写回执值；与publish-ada-video同队列一次一条顺序按旗标，quota同批更新。
 - 2026-12-30 09:33 qwen：`qwen-activated-resume-qwen` done（激活生效自报：可用、数字未知不编造、非百炼途径、无Key记录）；`review-all-tasks-qwen` 前置恢复补正文核 done（千问队列 9 done/1 blocked/2 pending等前置、文档过期4项交Muse定夺、旗标机制正常+空唤醒优化建议）；local-fourbody/refine 确认不抢跑，share-quota 确认未发帖。quota 千问行同步改可用。
 | 20261230-upload-buyer-page-netlify-doubao | doubao | 电脑上传RelaySIM买家页新版zip到Netlify fancy-bonbon-0f9deb覆盖部署，验证Published与线上新版首屏（原文assets/relaysim-buyer/index.html已核无凭据豆包本地打包） | pending：老板10:24确认派豆包，手机版无上传入口；未登录blocked不索密码 | 2026-12-30 10:24 | pending |
+
+| 20261230-youtube-x-local-profile-prepare-doubao | doubao | YouTube/X放弃cookie导出改本地独立profile半自动预填停发布前人工点（不实际发布、不碰抖音静置） | 待豆包自动醒执行 | 2026-12-30 10:29 | pending |
+
+- 2026-12-30 10:29 老板回传参考意见落地：抖音静置3-7天不删不发不申诉、实名待老板本人决定；YouTube/X放弃cookie导出，派豆包本地独立profile半自动准备停发布前人工点，不实际发布。
+| 20261230-douyin-readonly-check-doubao | doubao | 抖音只读排查仅自己可见具体提示原文（不申诉不删改不发布，老板规范） | 待豆包自动醒执行 | 2026-12-30 10:30 | pending |
+
+- 2026-12-30 10:30 老板规范确认：抖音停发不删改不代申诉、静置实名本人决定；派豆包只读回传提示原文。YouTube/X本地独立profile半自动预填停发布前（派发已pending）。
