@@ -9,7 +9,7 @@ route_reason: "老板决策单（2026-12-30）：本地盘点/批量只读排查
 quota_estimate: "免费（不用Pro/生视频）"
 quota_limit: "豆包免费；不用Pro/生视频，触限停下回执blocked不充值"
 time_limit: "90m（超时停下回执已完成部分+卡点，不无限重试；同错重试≤2）"
-status: pending
+status: done
 created_by: muse
 ---
 

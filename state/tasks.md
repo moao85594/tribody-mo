@@ -116,15 +116,15 @@
 - 2026-12-30 09:22 老板说千问已手动激活（此前没额度、百炼Key未接，wake blocked 结论C）。新增 qwen-activated-resume-qwen：千问自报当前额度/激活方式类别（绝不索要记录Key凭据值）、更新 quota.md 千问行、恢复前置已满足队列——review-all-tasks-qwen 补正文核；local-fourbody-qwen/refine-qwen 等反重力第2段前置（17%暂停）不抢跑；share-quota-qwen 缺邀请码账号不恢复不发帖。solo一次一条省额度，额度仍零则blocked不充值。
 - 2026-12-30 09:33 老板授权短暂关浏览器导出（选解锁路径1）并补充「让豆包复制好文件发给我」。新增 export-youtube-x-close-browser-doubao：豆包正常关闭Chrome/Edge后离线复制cookie库+DPAPI解密导出 youtube_ada.json/x_ada.json 到 work 本任务 private，导出后重开浏览器恢复页面；不强杀丢数据不清登录态，X先核账号，频道「阿达讲AI」只核实不建不改名；回执给老板可直接打开发送的完整路径文件名提醒发给Muse，凭据不push不写回执值；与publish-ada-video同队列一次一条顺序按旗标，quota同批更新。
 - 2026-12-30 09:33 qwen：`qwen-activated-resume-qwen` done（激活生效自报：可用、数字未知不编造、非百炼途径、无Key记录）；`review-all-tasks-qwen` 前置恢复补正文核 done（千问队列 9 done/1 blocked/2 pending等前置、文档过期4项交Muse定夺、旗标机制正常+空唤醒优化建议）；local-fourbody/refine 确认不抢跑，share-quota 确认未发帖。quota 千问行同步改可用。
-| 20261230-upload-buyer-page-netlify-doubao | doubao | 电脑上传RelaySIM买家页新版zip到Netlify fancy-bonbon-0f9deb覆盖部署，验证Published与线上新版首屏（原文assets/relaysim-buyer/index.html已核无凭据豆包本地打包） | pending：老板10:24确认派豆包，手机版无上传入口；未登录blocked不索密码 | 2026-12-30 10:24 | pending |
+| 20261230-upload-buyer-page-netlify-doubao | doubao | 电脑上传RelaySIM买家页新版zip到Netlify fancy-bonbon-0f9deb覆盖部署，验证Published与线上新版首屏（原文assets/relaysim-buyer/index.html已核无凭据豆包本地打包） | blocked：本地 zip 已打包核对（单条目 index.html，敏感词 0）；Chrome 401 未登录、Edge 后台 AX 为空无法核实登录态/定位上传控件；未部署未改站点设置；线上旧页原样。回执 `receipts/20261230-upload-buyer-page-netlify-doubao.md` | 2026-12-30 11:14 | blocked |
 
-| 20261230-youtube-x-local-profile-prepare-doubao | doubao | YouTube/X放弃cookie导出改本地独立profile半自动预填停发布前人工点（不实际发布、不碰抖音静置） | 待豆包自动醒执行 | 2026-12-30 10:29 | pending |
+| 20261230-youtube-x-local-profile-prepare-doubao | doubao | YouTube/X放弃cookie导出改本地独立profile半自动预填停发布前人工点（不实际发布、不碰抖音静置） | blocked：D 盘独立 profile 目录+启动说明+半自动流程+YouTube Shorts/X 推文预填草稿（第02期）已备；主浏览器只读核 YouTube @adaexplainsai、X @mo0362358878561 登录态在；卡点：独立 profile 需老板本人登录。回执 `receipts/20261230-youtube-x-local-profile-prepare-doubao.md` | 2026-12-30 11:21 | blocked |
 
 - 2026-12-30 10:29 老板回传参考意见落地：抖音静置3-7天不删不发不申诉、实名待老板本人决定；YouTube/X放弃cookie导出，派豆包本地独立profile半自动准备停发布前人工点，不实际发布。
-| 20261230-douyin-readonly-check-doubao | doubao | 抖音只读排查仅自己可见具体提示原文（不申诉不删改不发布，老板规范） | 待豆包自动醒执行 | 2026-12-30 10:30 | pending |
+| 20261230-douyin-readonly-check-doubao | doubao | 抖音只读排查仅自己可见具体提示原文（不申诉不删改不发布，老板规范） | done：受限作品提示原文已逐字回传；判定有明确违规词条「涉及违规网络服务（画面）」，规则4条+修改建议3条见回执；未申诉/删改/发布/点验证码。回执 `receipts/20261230-douyin-readonly-check-doubao.md` | 2026-12-30 11:08 | done |
 
 - 2026-12-30 10:30 老板规范确认：抖音停发不删改不代申诉、静置实名本人决定；派豆包只读回传提示原文。YouTube/X本地独立profile半自动预填停发布前（派发已pending）。
-| 20261230-n8n-readonly-audit-doubao | doubao | n8n只读审计：C/D容量与D盘目录、n8n/Docker/Node/Python/FFmpeg/Git有无版本路径、n8n数据与备份现状（只看不动不清理迁移不读密钥值） | 待豆包自动醒执行 | 2026-12-30 10:33 | pending |
+| 20261230-n8n-readonly-audit-doubao | doubao | n8n只读审计：C/D容量与D盘目录、n8n/Docker/Node/Python/FFmpeg/Git有无版本路径、n8n数据与备份现状（只看不动不清理迁移不读密钥值） | done：结论「没有需新装」；n8n/Docker 均未安装，Node26/Python312/FFmpeg9.1/Git2.56 齐备；容量/目录/进程端口/备份实测见底稿；风险标红5项+建议清单见回执。回执 `receipts/20261230-n8n-readonly-audit-doubao.md` | 2026-12-30 11:10 | done |
 | 20261230-n8n-audit-review-qwen | qwen | 复核豆包n8n审计报告+长文整理老板版结论（待豆包审计回执done前置，不抢跑） | 待前置：20261230-n8n-readonly-audit-doubao回执done后执行 | 2026-12-30 10:33 | pending |
 
 - 2026-12-30 10:33 老板决策单落仓：派豆包 n8n 只读审计（清单1.1-1.6全文写入派发，只看不动、不清理不迁移不删除不安装不改配置不启停服务，密钥/cookie/token/环境变量只记有无条数绝不读值，产物 work 本任务目录，回执一句话结论+实测数字路径+标红风险+只建议不执行）；派千问复核审计/长文整理待豆包回执done前置（09:22已激活恢复，长材料特长，自动醒未完全验证可能需老板触发）；反重力17%低于20%硬底线只应急、硬活全停，本轮不派。

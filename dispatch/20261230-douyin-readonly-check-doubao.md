@@ -9,7 +9,7 @@ route_reason: "本地已登录浏览器只读查看是豆包特长且免费；�
 quota_estimate: "免费（不用Pro/生视频）"
 quota_limit: "豆包免费；不用Pro/生视频，触限停接blocked不充值"
 time_limit: "30m"
-status: pending
+status: done
 created_by: muse
 ---
 
