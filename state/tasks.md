@@ -135,3 +135,10 @@
 - 2026-12-30 12:28 doubao：`20261230-n8n-fullset-install-doubao` blocked。n8n npm 安装中止（engines 语义兼容 Node v26，但 sqlite3/kafka/cpu-features 原生模块无 Windows 预编译、本机无 VS C++ 工具链），主包未落地，未降级 Node、未装 Docker、未代建账号；E 盘增量备份首跑完成（脚本 scripts\backup-work-materials.ps1，robocopy 无 /MIR），计划任务 TribodyWorkBackup 每日 03:30 下次 2026-12-31 03:30；向日葵自启保留只读核；C 盘 A/B/C 审计清单完成零删除；上云仅出候选清单。解锁路径：老板装 VS Build Tools（路径A）或改派 Docker（路径B）。
 - 2026-12-30 12:31 qwen：「n8n-fullset-review-qwen」登记 doing——前置「n8n-fullset-install-doubao」回执 blocked 满足开工条件（done或blocked），本轮只读复核，不代修。
 - 2026-12-30 12:35 qwen：`n8n-fullset-review-qwen` done（pipeline第2段，前置 install-doubao 12:28 blocked 满足开工条件）：只读抽查6项全通过，无实质分歧不需打回；顺带修正 `n8n-audit-review-qwen` 台账行 doing→done 悬挂（11:22 实际已 done，当时 sed 未命中）。未执行任何安装/清理/迁移，未读凭据。
+| 20261230-n8n-docker-install-doubao | doubao | 老板拍板「路径B改走Docker部署」第1段：预检+Docker Desktop官方包落D盘（本体D:\Docker\DockerDesktop/WSL数据D:\DockerData）+官方n8n镜像只绑127.0.0.1:5678数据bind D:\n8n-data真验，停容器交老板建号，清npm残留D:\n8n-app；UAC/重启/WSL未就绪blocked等老板不代点 | 待 pull 执行（豆包每小时旗标自动醒） | 2026-12-30 13:28 | pending |
+| 20261230-n8n-docker-review-qwen | qwen | 路径B第2段：独立复核豆包Docker+n8n执行结果（只读抽查落盘/端口/数据/残留/红线/台账） | 待第1段回执 done/blocked 后执行 | 2026-12-30 13:28 | pending |
+
+- 2026-12-30 13:28 老板在赚钱小队工作台选「路径B：改走Docker部署」解锁n8n（放弃VS工具链/npm路线，不降级Node）。Muse派流水线两段：豆包免费执行（预检虚拟化/WSL→Docker Desktop官方安装包签名核对、官方参数本体与WSL数据指D盘防默认落C、免费版不付费不绑卡不登录Hub→官方镜像docker.n8n.io/n8nio/n8n只绑127.0.0.1:5678、数据bind mount D:\n8n-data被E盘备份覆盖、compose+start-n8n.cmd落盘→健康检查/监听/数据落点真验→停容器交老板本人建owner账号→真验通过后清agent残留D:\n8n-app约1.07GB）；千问低耗独立复核待前置。UAC/管理员/重启/WSL功能启用一律blocked等老板本人不代点不擅自重启。向日葵授权/C盘清理排期/上云选型/hayou_tong_mp与_tools补备份源/Docker常驻自启均未拍板不顺手做；E盘每日03:30备份不受影响不改动。反重力17%应急专用不派。
+| 20261230-douyin-ai-prefill-doubao | doubao | 抖音恢复AI干货本地预填停发布前老板手动点（不发海外号码、不删改受限作品不申诉） | 待pull执行（豆包每小时旗标自动醒） | 2026-12-30 14:32 | pending |
+
+- 2026-12-30 14:31 老板确认抖音恢复发AI干货、不发海外号码题材。派豆包本地预填《AI工具每天省2小时》同题材成片，勾AI声明停发布按钮前老板手动点；不删改受限作品不申诉，通知新警告停。
