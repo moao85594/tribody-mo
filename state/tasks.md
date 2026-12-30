@@ -125,11 +125,13 @@
 
 - 2026-12-30 10:30 老板规范确认：抖音停发不删改不代申诉、静置实名本人决定；派豆包只读回传提示原文。YouTube/X本地独立profile半自动预填停发布前（派发已pending）。
 | 20261230-n8n-readonly-audit-doubao | doubao | n8n只读审计：C/D容量与D盘目录、n8n/Docker/Node/Python/FFmpeg/Git有无版本路径、n8n数据与备份现状（只看不动不清理迁移不读密钥值） | done：结论「没有需新装」；n8n/Docker 均未安装，Node26/Python312/FFmpeg9.1/Git2.56 齐备；容量/目录/进程端口/备份实测见底稿；风险标红5项+建议清单见回执。回执 `receipts/20261230-n8n-readonly-audit-doubao.md` | 2026-12-30 11:10 | done |
-| 20261230-n8n-audit-review-qwen | qwen | 复核豆包n8n审计报告+长文整理老板版结论 | doing：11:20 千问开工，前置豆包审计回执已 done（11:10），开始逐项复核并整理结论 | 2026-12-30 11:20 | doing |
+| 20261230-n8n-audit-review-qwen | qwen | 复核豆包n8n审计报告+长文整理老板版结论 | done：复核通过无分歧，3处小遗漏（git状态已补核clean），老板版结论+5道选择题见回执 `receipts/20261230-n8n-audit-review-qwen.md`（11:22 完成，本行由 12:35 批修正 doing→done 悬挂） | 2026-12-30 11:22 | done |
 | 20261230-n8n-fullset-install-doubao | doubao | 老板拍板「按千问推荐全套办」：n8n轻量装D盘+E盘增量备份+向日葵只读核+C盘清理审计清单（不删不改不代建账号） | blocked：n8n 安装受阻（sqlite3 5.1.7 无现代 Node Windows 预编译、本机无 VS C++ 工具链，主包未落地）；E 盘首次全量备份+计划任务 TribodyWorkBackup 已落地；向日葵只读核完成；C 盘审计清单完成零删除。回执 `receipts/20261230-n8n-fullset-install-doubao.md` | 2026-12-30 12:10 | blocked |
+| 20261230-n8n-fullset-review-qwen | qwen | 独立复核豆包「按千问推荐全套办」执行结果（只读） | done：6 项逐项实测复核全通过、无实质分歧；2 处良性数字偏差（damai 备份计数偏旧、任务下次运行差30秒）；n8n 确未装成，解锁等老板路径A装VS工具链或路径B改Docker；老板版一句话现状见回执 `receipts/20261230-n8n-fullset-review-qwen.md` | 2026-12-30 12:35 | done |
 
 - 2026-12-30 10:33 老板决策单落仓：派豆包 n8n 只读审计（清单1.1-1.6全文写入派发，只看不动、不清理不迁移不删除不安装不改配置不启停服务，密钥/cookie/token/环境变量只记有无条数绝不读值，产物 work 本任务目录，回执一句话结论+实测数字路径+标红风险+只建议不执行）；派千问复核审计/长文整理待豆包回执done前置（09:22已激活恢复，长材料特长，自动醒未完全验证可能需老板触发）；反重力17%低于20%硬底线只应急、硬活全停，本轮不派。
 - 2026-12-30 11:20 qwen：`n8n-audit-review-qwen` 登记 doing——前置 n8n-readonly-audit-doubao 已 done，本轮开工复核+整理老板版结论。
 - 2026-12-30 11:22 qwen：`n8n-audit-review-qwen` done（pipeline第2段，前置豆包审计11:10 done）：复核通过无分歧，遗漏3处小项（其中git状态已由千问补核clean）；回执给出老板版结论与5道拍板选择题，未执行任何安装/清理/迁移。
 - 2026-12-30 12:28 doubao：`20261230-n8n-fullset-install-doubao` blocked。n8n npm 安装中止（engines 语义兼容 Node v26，但 sqlite3/kafka/cpu-features 原生模块无 Windows 预编译、本机无 VS C++ 工具链），主包未落地，未降级 Node、未装 Docker、未代建账号；E 盘增量备份首跑完成（脚本 scripts\backup-work-materials.ps1，robocopy 无 /MIR），计划任务 TribodyWorkBackup 每日 03:30 下次 2026-12-31 03:30；向日葵自启保留只读核；C 盘 A/B/C 审计清单完成零删除；上云仅出候选清单。解锁路径：老板装 VS Build Tools（路径A）或改派 Docker（路径B）。
-- 2026-12-30 04:31 qwen：「n8n-fullset-review-qwen」登记 doing——前置「n8n-fullset-install-doubao」回执 blocked 满足开工条件（done或blocked），本轮只读复核，不代修。
+- 2026-12-30 12:31 qwen：「n8n-fullset-review-qwen」登记 doing——前置「n8n-fullset-install-doubao」回执 blocked 满足开工条件（done或blocked），本轮只读复核，不代修。
+- 2026-12-30 12:35 qwen：`n8n-fullset-review-qwen` done（pipeline第2段，前置 install-doubao 12:28 blocked 满足开工条件）：只读抽查6项全通过，无实质分歧不需打回；顺带修正 `n8n-audit-review-qwen` 台账行 doing→done 悬挂（11:22 实际已 done，当时 sed 未命中）。未执行任何安装/清理/迁移，未读凭据。

@@ -9,7 +9,7 @@ route_reason: "千问是本方案推荐者且长资料复核强，作独立复�
 quota_estimate: "低（读回执+只读抽查，不跑批量操作）"
 quota_limit: "低；超限停并回执blocked，不硬撑"
 time_limit: "45m（前置done后起算）；同一错误重试≤2次"
-status: pending
+status: done
 created_by: muse
 ---
 
