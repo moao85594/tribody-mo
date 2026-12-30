@@ -9,7 +9,7 @@ route_reason: "本地执行活+免费额度优先；反重力17%低于20%硬底�
 quota_estimate: "免费（本地安装/脚本/只读核查，不用Pro/生视频）"
 quota_limit: "免费；触及付费/充值立即停并回执blocked"
 time_limit: "120m；超时停下回执已完成部分+卡点，不无限重试；同一错误重试≤2次"
-status: pending
+status: blocked
 created_by: muse
 ---
 
