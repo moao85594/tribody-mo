@@ -33,3 +33,4 @@
 - 2026-12-30 00:49 老板定豆包自动干活不用盯电脑：派 dispatch/20261230-auto-work-doubao.md，脚本旗标+豆包定时30分钟见旗标才醒、队列自动续跑（wake-qwen→review-all→新pending）、额度实查不用Pro/生视频；手动触发配置一次后全自动。
 - 2026-12-30 09:00 老板网页版登录好了：派 dispatch/20261230-export-youtube-x-cookies-doubao.md 豆包免费重新导出 YouTube/X cookie 只存 D 盘 private、凭据不push、抖音不重复导、YouTube频道只确认不擅自建；豆包每小时自动醒见旗标执行，老板无需逐条触发，导好后老板把文件发 Muse 导入。
 - 2026-12-30 09:10 老板确认：派豆包本地发阿达视频。抖音cookie云端导入验证失效（异地IP风控、未实名禁短信），改走老板电脑已登录浏览器本地发布既有成片。已派 dispatch/20261230-publish-ada-video-douyin-doubao.md（豆包免费）：只读盘点选最新成片不删改、发前查通知警告停发、AI声明无引流、发后核审核带链接，blocked不点验证码不索密码，禁C盘凭据不push；豆包每小时自动醒见旗标执行。
+- 2026-12-30 09:22 老板手动激活千问（此前没额度、百炼Key未接）。已派 dispatch/20261230-qwen-activated-resume-qwen.md：千问自报额度/激活方式类别不记Key、更新quota千问行、恢复review-all补正文核；local-fourbody/refine第3段等反重力前置不抢跑，share-quota等邀请码账号不恢复。solo一次一条省额度，旗标触发。

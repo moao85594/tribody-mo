@@ -110,3 +110,6 @@
 
 - 2026-12-30 09:10 老板确认派豆包本地发阿达视频。背景：抖音cookie老板已发Claude导入但云端验证失效（异地IP风控，账号未实名禁短信登录），老板电脑网页版已登录、电脑上本来就有一个阿达视频。新增 publish-ada-video-douyin-doubao：豆包免费本地只读盘点D盘阿达讲AI目录选最新成片不删改，用已登录抖音创作者中心发「阿达讲AI」，发前查通知有警告停发，标题零基础实用无引流词无价格联系方式勾AI声明，发后核审核回执带链接；找不到视频/未登录/验证码blocked不点验证码不索密码；禁C盘一文件夹凭据不push，quota字段同批更新。豆包每小时自动醒见旗标执行，老板无需逐条触发。
 - 2026-12-30 09:15 doubao：`20261230-export-youtube-x-cookies-doubao` blocked；Chrome Default / Edge Default 的 Cookies 库被运行中浏览器独占锁定（复制拒访、esentutl -1032、sqlite immutable 直开失败），无 CDP 调试端口、无导出扩展、Python312 无 Playwright；YouTube 页面侧判已登录（Google 会员名「岙」），频道「阿达讲AI」与 X 登录态未核实，未建频道/未改名；抖音文件未碰。三条解锁路径：①老板授权关闭浏览器后离线解密导出；②扩展手动导出到 private；③D 盘专属 profile 重登后豆包导出。本次免费，未用 Pro/生视频。
+| 20261230-qwen-activated-resume-qwen | qwen | 【高优先】老板手动激活千问：自报额度/激活方式（不记Key）更新quota千问行，恢复review-all补正文核，local-fourbody/refine等反重力前置不抢跑，share-quota等邀请码不恢复 | 待千问旗标触发执行（solo一次一条省额度） | 2026-12-30 09:22 | pending |
+
+- 2026-12-30 09:22 老板说千问已手动激活（此前没额度、百炼Key未接，wake blocked 结论C）。新增 qwen-activated-resume-qwen：千问自报当前额度/激活方式类别（绝不索要记录Key凭据值）、更新 quota.md 千问行、恢复前置已满足队列——review-all-tasks-qwen 补正文核；local-fourbody-qwen/refine-qwen 等反重力第2段前置（17%暂停）不抢跑；share-quota-qwen 缺邀请码账号不恢复不发帖。solo一次一条省额度，额度仍零则blocked不充值。
