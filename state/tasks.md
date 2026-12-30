@@ -125,6 +125,7 @@
 
 - 2026-12-30 10:30 老板规范确认：抖音停发不删改不代申诉、静置实名本人决定；派豆包只读回传提示原文。YouTube/X本地独立profile半自动预填停发布前（派发已pending）。
 | 20261230-n8n-readonly-audit-doubao | doubao | n8n只读审计：C/D容量与D盘目录、n8n/Docker/Node/Python/FFmpeg/Git有无版本路径、n8n数据与备份现状（只看不动不清理迁移不读密钥值） | done：结论「没有需新装」；n8n/Docker 均未安装，Node26/Python312/FFmpeg9.1/Git2.56 齐备；容量/目录/进程端口/备份实测见底稿；风险标红5项+建议清单见回执。回执 `receipts/20261230-n8n-readonly-audit-doubao.md` | 2026-12-30 11:10 | done |
-| 20261230-n8n-audit-review-qwen | qwen | 复核豆包n8n审计报告+长文整理老板版结论（待豆包审计回执done前置，不抢跑） | 待前置：20261230-n8n-readonly-audit-doubao回执done后执行 | 2026-12-30 10:33 | pending |
+| 20261230-n8n-audit-review-qwen | qwen | 复核豆包n8n审计报告+长文整理老板版结论 | doing：11:20 千问开工，前置豆包审计回执已 done（11:10），开始逐项复核并整理结论 | 2026-12-30 11:20 | doing |
 
 - 2026-12-30 10:33 老板决策单落仓：派豆包 n8n 只读审计（清单1.1-1.6全文写入派发，只看不动、不清理不迁移不删除不安装不改配置不启停服务，密钥/cookie/token/环境变量只记有无条数绝不读值，产物 work 本任务目录，回执一句话结论+实测数字路径+标红风险+只建议不执行）；派千问复核审计/长文整理待豆包回执done前置（09:22已激活恢复，长材料特长，自动醒未完全验证可能需老板触发）；反重力17%低于20%硬底线只应急、硬活全停，本轮不派。
+- 2026-12-30 11:20 qwen：`n8n-audit-review-qwen` 登记 doing——前置 n8n-readonly-audit-doubao 已 done，本轮开工复核+整理老板版结论。
