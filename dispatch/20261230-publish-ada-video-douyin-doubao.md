@@ -9,7 +9,7 @@ route_reason: "本地文件定位+已登录浏览器操作是豆包特长且免�
 quota_estimate: "免费（豆包免费档，不用Pro/生视频）"
 quota_limit: "豆包免费不限；不用Pro模型/生视频，触计量底线停接回执blocked不充值"
 time_limit: "45m"
-status: doing
+status: blocked
 created_by: muse
 ---
 
