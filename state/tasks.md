@@ -90,7 +90,7 @@
 - 2026-12-30 00:17 doubao：12 条队列清完（10 done / 2 blocked：export-cookies、share-quota），回执均在 receipts/；state/quota.md 豆包行同批更新。
 | 20261230-review-all-tasks-doubao | doubao | 【高优先】全量任务待办复查主表：仓库队列三账对齐+Muse云端任务+额度实查（含豆包额度/自动执行/抖音YouTube X接入） | done：44 条对账（26 done/3 blocked/14 pending/1 cancelled），回执 `receipts/20261230-review-all-tasks-doubao.md` | 2026-12-30 02:15 | done |
 | 20261230-review-all-tasks-antigravity | antigravity | 全量复查硬活段极简核（pending四条前置/预算/触发，≤800字可同批） | 已完成极简核（同批合并），回执 `receipts/20261230-review-all-tasks-antigravity.md` | 2026-12-30 00:46 | done |
-| 20261230-review-all-tasks-qwen | qwen | 全量复查文档段核（队列对账/文档过期/额度实报，百炼恢复后） | blocked：前置wake-qwen-bailian未恢复不硬撑；已附只读对账（8回执入库、文档过期3项、旗标正常）`receipts/20261230-review-all-tasks-qwen.md`，额度恢复后补正文核 | 2026-12-30 04:02 | blocked |
+| 20261230-review-all-tasks-qwen | qwen | 全量复查文档段核（队列对账/文档过期/额度实报，百炼恢复后） | done：老板09:22激活前置恢复，正文核补完（队列9 done/1 blocked/2 pending等前置、文档过期4项清单、额度实报激活生效数字未知），回执 `receipts/20261230-review-all-tasks-qwen.md` | 2026-12-30 09:33 | done |
 
 - 2026-12-30 00:40 老板定：把 Muse 那些任务交给四体系统再复查一遍。新增 review-all-tasks 三段：豆包免费做全量主表（仓库+Muse云端+额度，含豆包额度实查与自动执行结论）、反重力极简核硬活段、千问百炼恢复后核文档段；不重复执行 done，账实不符列证据，Muse 汇总汇报老板。
 | 20261230-auto-work-antigravity | antigravity | 自动干活不超额度：脚本旗标+AI≥60分钟见旗标才醒，20%硬底线、每日≤约1.3%预算（28%摊到2027-01-05重置），触底线停接转派 | 待触发配置（可与review-all同批） | 2026-12-30 00:44 | pending |
@@ -110,10 +110,8 @@
 
 - 2026-12-30 09:10 老板确认派豆包本地发阿达视频。背景：抖音cookie老板已发Claude导入但云端验证失效（异地IP风控，账号未实名禁短信登录），老板电脑网页版已登录、电脑上本来就有一个阿达视频。新增 publish-ada-video-douyin-doubao：豆包免费本地只读盘点D盘阿达讲AI目录选最新成片不删改，用已登录抖音创作者中心发「阿达讲AI」，发前查通知有警告停发，标题零基础实用无引流词无价格联系方式勾AI声明，发后核审核回执带链接；找不到视频/未登录/验证码blocked不点验证码不索密码；禁C盘一文件夹凭据不push，quota字段同批更新。豆包每小时自动醒见旗标执行，老板无需逐条触发。
 - 2026-12-30 09:15 doubao：`20261230-export-youtube-x-cookies-doubao` blocked；Chrome Default / Edge Default 的 Cookies 库被运行中浏览器独占锁定（复制拒访、esentutl -1032、sqlite immutable 直开失败），无 CDP 调试端口、无导出扩展、Python312 无 Playwright；YouTube 页面侧判已登录（Google 会员名「岙」），频道「阿达讲AI」与 X 登录态未核实，未建频道/未改名；抖音文件未碰。三条解锁路径：①老板授权关闭浏览器后离线解密导出；②扩展手动导出到 private；③D 盘专属 profile 重登后豆包导出。本次免费，未用 Pro/生视频。
-| 20261230-qwen-activated-resume-qwen | qwen | 【高优先】老板手动激活千问：自报额度/激活方式（不记Key）更新quota千问行，恢复review-all补正文核，local-fourbody/refine等反重力前置不抢跑，share-quota等邀请码不恢复 | doing，千问 09:32 开始（旗标+pull 发现本派发） | 2026-12-30 09:32 | doing |
+| 20261230-qwen-activated-resume-qwen | qwen | 【高优先】老板手动激活千问：自报额度/激活方式（不记Key）更新quota千问行，恢复review-all补正文核，local-fourbody/refine等反重力前置不抢跑，share-quota等邀请码不恢复 | done：激活生效、review-all补核done、排队两条确认不抢跑、share-quota不恢复，回执 `receipts/20261230-qwen-activated-resume-qwen.md` | 2026-12-30 09:33 | done |
 
 - 2026-12-30 09:22 老板说千问已手动激活（此前没额度、百炼Key未接，wake blocked 结论C）。新增 qwen-activated-resume-qwen：千问自报当前额度/激活方式类别（绝不索要记录Key凭据值）、更新 quota.md 千问行、恢复前置已满足队列——review-all-tasks-qwen 补正文核；local-fourbody-qwen/refine-qwen 等反重力第2段前置（17%暂停）不抢跑；share-quota-qwen 缺邀请码账号不恢复不发帖。solo一次一条省额度，额度仍零则blocked不充值。
-
-| 20261230-export-youtube-x-close-browser-doubao | doubao | 【高优先】老板授权短暂关Chrome/Edge离线导出YouTube/X cookie到private并复制好文件路径发老板（不强杀不清登录态，导出后重开恢复，凭据不push） | 待豆包自动醒执行（与publish-ada-video同队列一次一条） | 2026-12-30 09:33 | pending |
-
 - 2026-12-30 09:33 老板授权短暂关浏览器导出（选解锁路径1）并补充「让豆包复制好文件发给我」。新增 export-youtube-x-close-browser-doubao：豆包正常关闭Chrome/Edge后离线复制cookie库+DPAPI解密导出 youtube_ada.json/x_ada.json 到 work 本任务 private，导出后重开浏览器恢复页面；不强杀丢数据不清登录态，X先核账号，频道「阿达讲AI」只核实不建不改名；回执给老板可直接打开发送的完整路径文件名提醒发给Muse，凭据不push不写回执值；与publish-ada-video同队列一次一条顺序按旗标，quota同批更新。
+- 2026-12-30 09:33 qwen：`qwen-activated-resume-qwen` done（激活生效自报：可用、数字未知不编造、非百炼途径、无Key记录）；`review-all-tasks-qwen` 前置恢复补正文核 done（千问队列 9 done/1 blocked/2 pending等前置、文档过期4项交Muse定夺、旗标机制正常+空唤醒优化建议）；local-fourbody/refine 确认不抢跑，share-quota 确认未发帖。quota 千问行同步改可用。

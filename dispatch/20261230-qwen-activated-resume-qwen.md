@@ -9,7 +9,7 @@ route_reason: "老板已手动激活千问，千问是本地长文/长资料/文
 quota_estimate: "低（自报额度+短回执+一条文档复查补正文，solo一次一条）"
 quota_limit: "只做本派发两步；额度不明或低额度先只报额度停下，不硬撑、不充值"
 time_limit: "40m"
-status: pending
+status: done
 created_by: muse
 ---
 
