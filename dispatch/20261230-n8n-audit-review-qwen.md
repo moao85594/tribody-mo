@@ -9,7 +9,7 @@ route_reason: "老板决策单（2026-12-30）：千问2026-12-30 09:22已手动
 quota_estimate: "低（只读两份文件+写一份结论，不跑本地批量操作）"
 quota_limit: "低；额度不足/激活失效停下回执blocked不充值、不接百炼Key（Key决定等老板本人）"
 time_limit: "60m（前置满足后计时；超时停下回执已完成部分+卡点，同错重试≤2）"
-status: pending
+status: done
 created_by: muse
 ---
 
