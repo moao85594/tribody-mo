@@ -5,7 +5,7 @@
 | Agent | 额度类型 | 剩余/状态 | 重置时间 | 更新时间 | 备注 |
 |---|---|---|---|---|---|
 | Muse（云端中枢） | 免费额度 | 未知 | 未知 | 2026-12-29 | 能干的先干，省反重力 |
-| 豆包（本地） | 免费 | 免费跑量；本地无计量入口，剩余数字未知；Pro/生视频未使用 | —（免费，无重置周期；计量套餐重置时间未知） | 2026-12-30 02:16 | 批量/日常/中文短文案优先；12 条队列清完（10 done / 2 blocked：export-cookies、share-quota）；`wake-qwen-bailian-doubao` blocked（结论 C，本地只读排查免费）；`auto-work-doubao` done（旗标+定时自动机制配置，免费）；`review-all-tasks-doubao` done（全量对账主表，只读免费）；生视频/Pro 派发未标注不用 |
+| 豆包（本地） | 免费 | 免费跑量；本地无计量入口，剩余数字未知；Pro/生视频未使用 | —（免费，无重置周期；计量套餐重置时间未知） | 2026-12-30 09:15 | 批量/日常/中文短文案优先；12 条队列清完（10 done / 2 blocked：export-cookies、share-quota）；`wake-qwen-bailian-doubao` blocked（结论 C，本地只读排查免费）；`auto-work-doubao` done（旗标+定时自动机制配置，免费）；`review-all-tasks-doubao` done（全量对账主表，只读免费）；`export-youtube-x-cookies-doubao` blocked（主浏览器锁库无法离线导出，只读+GUI 观察免费）；生视频/Pro 派发未标注不用 |
 | 反重力 Antigravity（本地，内用 Gemini） | 付费，已充值 | **17% 剩余**（已用 83%，`agy usage` 实测）⚠️低额度触底线（已低于 20% 底线） | 2027-01-04T16:12:05Z（北京 2027-01-05 00:12） | 2026-12-30 00:46 | 同批完成 `boss-night-order` + `analyze-rules` + `review-all-tasks`（极低，平台显示）；已低于 20% 硬底线，暂停接 `local-fourbody`/`refine`/自动活，待重置或 Hub 拍板 |
 | 千问（本地智能体，2026-12-29 22:39 替代 Kimi） | 积分制付费 | **已没额度**（老板 2026-12-30 00:12 报告）⚠️超限停接；百炼免费额度已领待接入（wake blocked 等老板Key） | 未知 | 2026-12-30 04:02 | 本批旗标轮 8 条：quota-realtime/folder/c-drive/boss-night/analyze/crosscheck done + share-quota/review-all blocked（缺邀请码账号/前置未恢复）；消耗估算极低，local-fourbody/refine 第3段继续等反重力前置，未充值 |
 
@@ -30,3 +30,4 @@
 - 2026-12-30 01:21 doubao：`20261230-auto-work-doubao` done；本次消耗免费，剩余免费跑量（本地无计量入口，数字未知），重置 —/未知，来源无法核实；未用 Pro/生视频。
 - 2026-12-30 02:16 doubao：`20261230-review-all-tasks-doubao` done；本次消耗免费，剩余免费跑量（数字未知），重置 —/未知，来源无法核实；本地只读对账，未用 Pro/生视频。
 - 2026-12-30 04:02 千问：旗标轮执行队列8条（6 done/2 blocked），回执+本行同批 push；剩余仍已没额度（老板00:12报告，本地无查询入口），未充值未硬撑，等百炼接入或重置。
+- 2026-12-30 09:15 doubao：`20261230-export-youtube-x-cookies-doubao` blocked；本次消耗免费（只读排查+GUI 观察），剩余免费跑量（数字未知），重置未知，来源本地无计量入口；未用 Pro/生视频；解锁路径待 Hub 拍板（关浏览器离线解密 / 扩展手动导出 / D 盘专属 profile 重登）。
