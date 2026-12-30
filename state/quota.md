@@ -5,7 +5,7 @@
 | Agent | 额度类型 | 剩余/状态 | 重置时间 | 更新时间 | 备注 |
 |---|---|---|---|---|---|
 | Muse（云端中枢） | 免费额度 | 未知 | 未知 | 2026-12-29 | 能干的先干，省反重力 |
-| 豆包（本地） | 免费 | 免费跑量；本地无计量入口，剩余数字未知；Pro/生视频未使用 | —（免费，无重置周期；计量套餐重置时间未知） | 2026-12-30 09:15 | 批量/日常/中文短文案优先；12 条队列清完（10 done / 2 blocked：export-cookies、share-quota）；`wake-qwen-bailian-doubao` blocked（结论 C，本地只读排查免费）；`auto-work-doubao` done（旗标+定时自动机制配置，免费）；`review-all-tasks-doubao` done（全量对账主表，只读免费）；`export-youtube-x-cookies-doubao` blocked（主浏览器锁库无法离线导出，只读+GUI 观察免费）；生视频/Pro 派发未标注不用 |
+| 豆包（本地） | 免费 | 免费跑量；本地无计量入口，剩余数字未知；Pro/生视频未使用 | —（免费，无重置周期；计量套餐重置时间未知） | 2026-12-30 10:17 | 批量/日常/中文短文案优先；12 条队列清完（10 done / 2 blocked：export-cookies、share-quota）；`wake-qwen-bailian-doubao` blocked（结论 C，本地只读排查免费）；`auto-work-doubao` done（旗标+定时自动机制配置，免费）；`review-all-tasks-doubao` done（全量对账主表，只读免费）；`export-youtube-x-cookies-doubao` blocked（主浏览器锁库无法离线导出，只读+GUI 观察免费）；`export-youtube-x-close-browser-doubao` blocked（正常关浏览器后离线扫描，目标域 cookie 全 v20 App-Bound 不可离线解；账号已核：YouTube 频道 @adaexplainsai 存在、X @mo0362358878561 已登录；未硬解）；生视频/Pro 派发未标注不用 |
 | 反重力 Antigravity（本地，内用 Gemini） | 付费，已充值 | **17% 剩余**（已用 83%，`agy usage` 实测）⚠️低额度触底线（已低于 20% 底线） | 2027-01-04T16:12:05Z（北京 2027-01-05 00:12） | 2026-12-30 00:46 | 同批完成 `boss-night-order` + `analyze-rules` + `review-all-tasks`（极低，平台显示）；已低于 20% 硬底线，暂停接 `local-fourbody`/`refine`/自动活，待重置或 Hub 拍板 |
 | 千问（本地智能体，2026-12-29 22:39 替代 Kimi） | 积分制付费 | **可用**（老板 2026-12-30 09:22 手动激活，本会话正常执行为证）；具体积分数字未知（客户端无查询入口，不编造）；百炼未接入（wake blocked 结论C） | 未知 | 2026-12-30 09:33 | `20261230-qwen-activated-resume-qwen` done：自报额度+恢复队列（review-all 补正文核 done；local-fourbody/refine 等反重力前置不抢跑；share-quota 等邀请码不恢复）；本次消耗低，未充值 |
 
@@ -32,3 +32,4 @@
 - 2026-12-30 04:02 千问：旗标轮执行队列8条（6 done/2 blocked），回执+本行同批 push；剩余仍已没额度（老板00:12报告，本地无查询入口），未充值未硬撑，等百炼接入或重置。
 - 2026-12-30 09:33 千问：`qwen-activated-resume-qwen` done——老板09:22手动激活生效，本行改「可用」；积分数字未知（无查询入口）不编造，重置未知；本次消耗低，未充值。
 - 2026-12-30 09:15 doubao：`20261230-export-youtube-x-cookies-doubao` blocked；本次消耗免费（只读排查+GUI 观察），剩余免费跑量（数字未知），重置未知，来源本地无计量入口；未用 Pro/生视频；解锁路径待 Hub 拍板（关浏览器离线解密 / 扩展手动导出 / D 盘专属 profile 重登）。
+- 2026-12-30 10:17 doubao：`20261230-export-youtube-x-close-browser-doubao` blocked；本次消耗免费（正常关浏览器+离线扫描+GUI 账号核实），剩余免费跑量（数字未知），重置未知，来源未知；v20 App-Bound 离线不可解未硬解；未用 Pro/生视频。
